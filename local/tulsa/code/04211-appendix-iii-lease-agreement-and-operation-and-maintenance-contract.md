@@ -1,0 +1,5 @@
+# APPENDIX III LEASE AGREEMENT AND OPERATION AND MAINTENANCE CONTRACT
+
+THIS LEASE AGREEMENT AND OPERATION AND MAINTENANCE CONTRACT (hereinafter called "Agreement"), dated as of February 1, 1984, by and between the CITY OF TULSA, OKLAHOMA, as Lessor (hereinafter called "CITY"), a municipal corporation, the UTILITY BOARD of the City of Tulsa, (the "UTILITY BOARD") a board of the CITY, with exclusive powers and authority over the operation, management and control of the SYSTEM, as defined herein, under the Charter of the City, and the TULSA METROPOLITAN WATER AUTHORITY, acting by and through its trustees, as Lessee, (hereinafter called "AUTHORITY"), a public trust created under the authority of and pursuant to the provisions of Title 60, Oklahoma Statutes 1981, Sections 176 et seq., as amended and supplemented, cited as the Public Trust Act, which Agreement, from and after its execution ad delivery, shall supersede, replace and be substituted for any and all previously executed lease agreements, if any, between the CITY, the UTILITY BOARD and the AUTHORITY, pertaining to the hereinafter described "SYSTEM".
+
+---
