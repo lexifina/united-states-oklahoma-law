@@ -1,0 +1,24 @@
+# DIVISION 2. - SUMMARY IMPOUNDMENT OF CERTAIN OF CERTAIN EXOTIC WILDLIFE
+
+§ 35-230. - Summary impoundment of certain exotic wildlife; notice to owner required after impoundment; reclamation and conditions thereof; disposal if not reclaimed.
+
+(a) If at any time a particular animal defined in this article as exotic wildlife poses an imminent hazard to public health or safety by reason of its running at-large, being diseased, or being inadequately restrained by the person keeping or harboring it, the superintendent is authorized to summarily impounded the animal to a shelter designated by the superintendent and approved by the City Manager and to therein confine the animal in a humane manner; provided, prior to seizure and impoundment hereunder of animals that are diseased or inadequately restrained, the superintendent shall obtain a search warrant from the Municipal Court authorizing such seizure and impoundment, which search warrant, if issued, shall be based on facts or circumstances demonstrating that there is probable or reasonable cause to believe that diseased or inadequately restrained wildlife exists and is present on particular property; provided, further, no such search warrant shall be required if immediate seizure and impoundment of a diseased or inadequately restrained animal is necessary due to an emergency that threatens the public health or safety.
+
+(b) The owner of any exotic wildlife summarily impounded pursuant to Paragraph (a) of this section shall be given written notice of such impoundment within five days after the impoundment. Notice shall be given by personal delivery to the owner or by certified mail, return receipt requested, to the last known address of such owner; provided, if the identity of the owner is unknown and cannot be reasonably ascertained, or if the whereabouts or mailing address of the owner is unknown and cannot reasonably be ascertained, notice may be given by publication, one time, in a newspaper of general circulation within the City. The notice shall state that such animal
+or animals have been summarily impounded and shall describe the circumstances surrounding the impoundment. The notice shall also state that the owner has only a specified period of time within which to reclaim such animal and that such animal shall be disposed of by the superintendent if not timely reclaimed, as provided by Paragraph (c) of this section.
+
+(c) The owner any exotic wildlife summarily impounded pursuant to Paragraph (a) of this section may reclaim the animal within five working days from the date of the notice required by Paragraph (b) hereof; provided, such reclamation shall be conditioned upon an adequate showing by the owner that the animal will be kept at a lawful location, upon an adequate showing that a diseased animal will be provided all necessary veterinary care, upon a showing that the animal will be adequately restrained and upon the payment of all impoundment, custody, veterinary fees and/or other costs related to the impoundment, keeping and/or care of such animal, as determined by the City Manager or his/her designee.
+
+(d) In the event any exotic wildlife summarily impounded pursuant to Paragraph (a) of this section is not reclaimed by the owner thereof within five working days after the date of the notice required by Paragraph (b) of this section, such animal shall be deemed to have been abandoned by its owner. Upon such abandonment, the superintendent shall have the authority and option to remove the animal from the shelter approved by the City Manager and place the animal with a duly licensed wildlife refuge, sanctuary, habitat or area or with a qualified person or institution that can provide assurance that the animal will be properly protected and cared for, with such placement to be approved by the City Manager, or to humanely dispose of said animal, with such disposal to be approved by the City Manager.
+
+(e) For purposes of this section, the term "inadequately restrained" shall mean and refer to a mode or method of keeping or harboring exotic wildlife that may not be sufficient to prevent such wildlife from escaping captivity and/or threatening humans, domestic animals or livestock.
+
+(Ord. No. 21334, § 1, 10-12-99; Ord. No. 21388, § 3, 12-21-99)
+
+§ 35-231. - List of institutions qualified to impound, keep, harbor, board and dispose of impounded exotic wildlife.
+
+The superintendent is hereby directed to prepare a list of available institutions with the means, knowledge, training and facilities to capture, keep, harbor, board and dispose of any exotic wildlife that may be impounded pursuant to the provisions of Section 2-230 of this article. Such list shall be prepared with the advice and concurrence of the Executive Director/CEO of the Oklahoma City Zoological Park and shall be approved by the City Manager.
+
+(Ord. No. 21334, § 1, 10-12-99)
+
+§§ 35-232—35-239. - Reserved.
