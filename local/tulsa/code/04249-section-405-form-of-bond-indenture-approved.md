@@ -1,0 +1,7 @@
+# Section 405. Form of Bond Indenture approved.
+
+The form of bond indenture to be executed by the trustees of the Tulsa Municipal Airport Trust and a bank designated by such trustees, which form has been filed with the City Clerk and is hereby made a part of the official record of the minutes of the governing board of the City of Tulsa, is hereby approved; provided, however, that the principal amount of the Bonds Series 1958, of said trustees authorized in said bond indenture shall not exceed Twenty-Five Million Dollars ($25,000,000), that the interest rate or rates to be borne by the Bond Series 1958, of the Trustees of the Tulsa Municipal Airport Trust shall be such that the net interest cost thereon shall not exceed five and one-half percent (5-1/2%) per annum, and that said Bonds Series 1958 shall mature not later than December 31, 1983, and no redemption premium on any of said Bonds Series 1958 shall exceed one hundred four and one-half per cent (104-1/2%) of the principal amount thereof; and provided further, that said trustees may name any bank in Tulsa, Oklahoma, or New York, N.Y. as trustees under said bond indenture and may name any bank or banks in Tulsa, Oklahoma, and New York, N.Y., and in such other cities as said trustees may determine, as paying agent or paying agents for said Bond Series 1958; and provided further, that any other modifications or changes in said bond indenture may be made by said trustees if approved by resolution of the governing Board of the City of Tulsa.
+
+*(Ord. No. 8461)*
+
+---
