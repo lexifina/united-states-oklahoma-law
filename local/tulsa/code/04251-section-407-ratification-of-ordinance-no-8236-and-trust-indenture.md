@@ -1,0 +1,3 @@
+# Section 407. Ratification of Ordinance No. 8236 and Trust Indenture.
+
+Ordinance No. 8236 heretofore duly adopted by the Board of Commissioners of the City of Tulsa on the 6th day of August, 1957, is hereby ratified, validated and confirmed, and the Tulsa Municipal Airport Trust created by the Trust Indenture dated August 2, 1957, and duly recorded in the records of the County Clerk of Tulsa County, Oklahoma, in Book 2803, Page 146, on the 9th day of August, 1957, a copy of which Trust Indenture is attached to said Ordinance No. 8236 and marked "Exhibit B," is approved, ratified and confirmed and
