@@ -1,0 +1,5 @@
+# Section 205. Inspections.
+
+By registering a neglected vacant building, an owner may consent to an Enforcement Officer inspecting the premises for the purpose of enforcing and assuring compliance with the provisions of this title. Upon the request of the Enforcement Officer, an owner may provide access to all interior portions of a vacant building in order to permit a compete inspection. Nothing contained herein, however, will diminish the owner’s right to insist upon the procurement of a search warrant from a court of competent jurisdiction by the Enforcement Officer or his or her designee in order to enable such inspection, and the Enforcement Officer will be required to obtain a search warrant whenever an owner refuses to permit a warrantless inspection of the premises after having been advised of his or her constitutional right to refuse entry without a warrant being obtained. In the case of an emergency, as defined herein, a warrantless entry/search is permitted.
+
+*(Ord. No. 22269, § 1, 7-15-2010)*
