@@ -1,0 +1,7 @@
+# Section 305. Appeals.
+
+Whenever the Grantee is aggrieved and it is alleged there is an error in any order, requirement, decision, or determination made by any person in the enforcement of any provision of this franchise, an appeal may be taken by the Grantee to the Director or the Director's designee. The Director or Director's designee shall provide Grantee with a hearing prior to issuing a written decision in the matter. The hearing shall take place no less than ten (10) business days after written notice of the date and time of the hearing has been provided to Grantee. The appeal must be presented upon written request to the Director, or the Director's designee. The Director, or the Director's designee, shall render a decision within ten (10) business days after affording Grantee a hearing as described herein-above. A decision from the Director, or the Director's designee, shall be made in writing, and shall be supported by written findings establishing the reasonableness of the decision. Appeal of any decisions made by the Director, or the Director's designee, shall be made to the governing body, and the governing body of City shall afford Grantee a hearing on the matter (upon ten (10) business days advance notice) before rendering a decision. Appeal of any decision made by the governing body shall be made to the District Court of Tulsa County, Oklahoma, and an appeal from any decision of the District Court shall be as in all other civil actions.
+
+*(Ord. No. 22415, § 1, 5-19-2011)*
+
+---
