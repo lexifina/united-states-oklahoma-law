@@ -1,0 +1,5 @@
+# Section 410. Inspection and testing.
+
+designee, shall be responsible for the supervision and control of such storerooms and warehouses and the supplies contained therein, and shall keep at all times a current inventory of such supplies along with complete records as to the acquisition and disposition of such supplies. With respect to supplies of a type peculiar to a using department, the Agent may permit them to be stored in storerooms or warehouses under the supervision of the head of that department, provided that such individual shall be required to maintain a current inventory of all such supplies and shall furnish the Agent, or his designee, with periodic reports showing the current inventory acquisition and disposition of all such supplies. The Agent, or his designee, shall be empowered to inspect such storerooms or warehouses at any time for the purpose of verifying the correctness of the inventory furnished, and for all other purposes connected with the performance of his duties under the terms of this chapter.
+
+*(Ord. No. 22529, § 1, 9-29-2011)*
