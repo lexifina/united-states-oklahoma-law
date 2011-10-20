@@ -1,0 +1,7 @@
+# Section 303. Adoption of Section 42.10, et seq., of the NFPA1, Fire Code, 2009 Edition.
+
+A certain document, three (3) copies of which are on file in each of the offices of the City Clerk of the City of Tulsa, Oklahoma, the Tulsa Airport Authority and the Superintendent of R.L. Jones, Jr. Airport, being marked and designated as NFPA1, Fire Code, 2009 Edition or as prescribed in the most current revision thereof, Aircraft Fuel Servicing, Section 42.10, et seq., which applies to the fuel servicing of all types of aircraft using liquid petroleum fuel in accordance with NFPA 407, Standard for Aircraft Fuel Servicing, 2007 Edition or as prescribed in the most current revision thereof, as published by the National Fire Protection Association, hereinafter the "Aircraft Fuel Servicing Code," is hereby adopted for the purpose of safeguarding life and property at the airports from fire and explosion hazards by regulating aircraft fuel service, as herein provided. Each and all of the regulations, provisions, penalties, terms and conditions of the NFPA1, Fire Code, 2009 Edition or as prescribed in the most current revision thereof, Section 42.10, et seq., and NFPA 407, Standard for Aircraft Fuel Servicing, 2007 Edition or as prescribed in the most current revision thereof, are hereby referred to, adopted and made a part hereof as if fully set out in this chapter.
+
+*(Ord. No. 22550, § 1, 10-20-2011)*
+
+---
