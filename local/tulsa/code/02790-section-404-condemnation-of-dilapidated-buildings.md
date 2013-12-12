@@ -1,0 +1,9 @@
+# Section 404. Condemnation of dilapidated buildings.
+
+a certified statement of the amount of the cost to the County Treasurer of the county in which the property is located. The costs shall be levied on the property and collected by the County Treasurer as are other taxes authorized by law. Until finally paid, the costs and the interest thereon shall be the personal obligation of the property owner from and after the date of the notice of dilapidation and lien is filed with the County Clerk. In addition the cost and the interest thereon shall be a lien against the property from the date the notice of the lien is filed with the county clerk. The lien shall continue until the cost is fully paid. The lien shall be coequal with the lien of *ad valorem* taxes and all other taxes and special assessments and shall be prior and superior to all other titles and liens against the property as provided for in 11 O.S.Supp.1998, § 22-112, and any and all amendments thereto.
+
+**B.** Any property owner may take an appeal to the City Council where it is alleged there is error in any order, requirement, decision or determination by the Hearing Officer. Such appeal shall be taken by filing written notice of appeal with the City Clerk within ten (10) business days after the administrative order, requirement, decision or determination has been rendered. The Council shall hold a hearing and may reverse or affirm, wholly or partly, or may modify the order, requirement, decision or determination appealed from and may make such order, requirement, decision or determination as ought to be made. An appeal stays all proceedings in furtherance of the action appealed from.
+
+**C.** The provisions of this section shall not apply to any property zoned and used for agricultural purposes.
+
+*(Ord. No. 19772; Ord. No. 22995, § 12, 12-12-2013)*
