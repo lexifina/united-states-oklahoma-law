@@ -1,0 +1,5 @@
+# B. Special Licenses.
+
+In those instances where it is shown to the satisfaction of the Director that a coin-operated device will be available for use by the public for a definite but limited period of time less than one (1) year, such as when displayed in connection with fairs, carnivals and places of amusement that operate only during certain seasons of the year, the Director may issue a special license therefor. Such special license may be issued for any number of thirty (30) day periods, shall state the precise dates for which issued and shall not be transferred from one machine to another. The license fee shall be computed and paid on the basis of one-tenth ($1/10$) of the annual rate for the type of device licensed for each thirty (30) day period for which such special license is issued. In the event the mechanical device is made available to the public for a period beyond that for which a special license has been issued, then a full year's license fee shall be due and payable.
+
+*(Ord. No. 16991; Ord. No. 23006, § 1, 1-9-2014)*
