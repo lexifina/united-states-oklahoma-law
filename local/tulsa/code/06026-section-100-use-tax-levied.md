@@ -1,0 +1,7 @@
+# Section 100. Use tax levied.
+
+There is hereby levied, for the storage, use or other consumption of tangible personal property purchased or brought into the City of Tulsa, a use tax of three and sixty-five one hundredths (3.65 or 3 65/100) percent of the purchase price of such property. Such tax shall be paid by every person storing, using or otherwise consuming within the City tangible personal property purchased or brought into the City. The tax levied herein shall be paid at the time of importation or storage of the property within the City and shall be assessed only on property purchased outside Oklahoma; provided, however, that the tax levied herein shall not be levied against tangible personal property intended solely for use outside the City but which is stored in the City pending shipment outside the City or which is temporarily retained in the City for the purpose of fabrication, repair, testing, alteration, maintenance or other service. Any person liable for payment of the tax authorized herein may deduct from such tax any local or municipal sales tax previously paid on such goods or services; provided, however, that the amount deducted shall not exceed the amount that would have been due if the taxes imposed by the City had been levied on the sale of such goods or services.
+
+*(Ord. No. 16232; Ord. No. 22423, § 1, 4-28-20110, eff. 10-1-2011; Ord. No. 23020, § 1, 1-16-2014; Ord. No. 23574, § 1, 10-26-2016)*
+
+---
