@@ -1,0 +1,15 @@
+# Section 1200. Membership.
+
+**A.** Pursuant to the Amended Charter of the City of Tulsa Article XII, Section 4, there is hereby created an advisory commission to the Mayor and City Council of the City of Tulsa, a municipal corporation, to be known as the Greater Tulsa Area African-American Affairs Commission, which shall be composed of twenty-three (23) members appointed by the Mayor and confirmed by a majority vote of the entire membership of the Council. Twelve (12) of the twenty-three (23) members shall each be the sole member representative of twelve (12) separate organizations, such organizations to be determined by the Mayor and submitted to, and approved by majority vote of the entire membership of the Council. Such twelve (12) organizations must have as their primary mission either the advancement of African-American culture and heritage, or the provision of services to the African-American community in Tulsa County. If the duly appointed member representative of an approved organization ceases to be an active member in good standing of such organization, the member position immediately becomes vacant and the vacancy shall be filled for completion of the term of the vacating member, all as provided in this Section.
+
+**B.** In the event of the death or resignation of a member or if such member is otherwise unable to serve, the position immediately becomes vacant and the Mayor shall appoint, subject to confirmation of the City Council, an individual to fill the unexpired term, all as provided in this Section.
+
+1. **Charter requirement.** Pursuant to the Amended Charter of the City of Tulsa, Article III, Section 1.4 (G), each of the twenty-three members of the Commission shall, as a condition of their appointment, and continued service, be qualified electors and maintain their principal residence within the city limits of the City of Tulsa.
+
+2. **Members recommended by Tulsa County.** The Board of Tulsa County Commissioners may, by adoption of a resolution, recommend to the Mayor four (4) candidates for membership, such members not to be among the members representing organizations and, the appointment to be determined and made by the Mayor and subsequently confirmed by the Council as provided in the Amended City Charter and this Section.
+
+3. **Terms of Members.** The terms of the initial twenty-three (23) members of the Commission shall be calculated as beginning on and from May 1, 2017, regardless of their date of appointment and confirmation. All members representing organizations shall serve two-year terms, and the remaining eleven (11) members shall serve terms, as follows: Three (3) member appointments, including one (1) appointment arising from County Commission recommendation, shall serve for
+
+---
+
+*Editor’s note—Ord. No. 23639, § 1, adopted February 22, 2017, set out provisions intended for use as chapter 11. As there were already provisions so designated, the provisions have been redesignated as chapter 12, at the editor’s discretion.*
