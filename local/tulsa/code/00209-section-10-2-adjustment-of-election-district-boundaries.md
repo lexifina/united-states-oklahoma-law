@@ -1,0 +1,9 @@
+# Section 10.2. Adjustment of election district boundaries.
+
+The Election District Commission shall adjust the boundaries of Election Districts each ten (10) years after the completion of the Federal Decennial Census. The Election District Commission shall determine the population of the city and each existing election district according to the preceding Federal Decennial Census and shall prepare a proposed Election District Plan. Each Election District Commission shall consider natural and neighborhood boundaries, shall disregard partisan considerations, and shall avoid diluting minority votes. Each district shall consist of contiguous, compact territory and be as nearly equal in population as possible. The district boundary lines shall conform with precinct boundary lines. The election District Plan shall establish the population and boundaries of each election district. The proposed Election District Plan shall include a map and description of the districts. The election District Commission shall hold at least one (1) public hearing on the proposed Election District Plan. Notice of the hearing shall be published in a newspaper of general circulation in the city at least ten (10) days prior to the date of the hearing. All meetings of the Election District commission shall be open meetings as regulated by the Oklahoma Open Meeting Act, Title 25, Oklahoma Statutes, Section 301 and following.
+
+**NOTE:** This section was amended to read as above by an amendment voted November 14, 2017, and approved by the Governor on February 21, 2018. There were 6,916 votes in favor of the amendment and 3,493 votes against the amendment. The title to this amendment read:
+
+Shall the City Charter of the City of Tulsa, Article VI, "Election and Qualification of Officers", Section 10.1, "Election District Commission", and Section 10.2, "Adjustment of
+
+---
