@@ -1,0 +1,7 @@
+# Section 1603. Fees.
+
+As provided in Section 36-506 of the State Act, the application and permit fees for attachment of small wireless communications facilities to an existing or replacement City-owned pole shall be Two Hundred Dollars ($200.00) each for the first five small wireless communications facilities on the same application and One Hundred Dollars ($100.00) for each additional small wireless communications facility on the same application. The application and permit fees for the installation, modification or replacement of a utility pole and the attachment of an associated small wireless communications facility thereto shall be Three Hundred Fifty Dollars ($350.00) per pole for access to the right-of-way. The annual rate for occupancy of the right-of-way, including attachment of small wireless communications facilities to City-owned poles, shall be Twenty Dollars ($20.00) per small wireless communications facility. There shall be no rate charged for the installation, placement, maintenance, operation or replacement of micro wireless communications facilities that are strung on cables between existing utility poles, in compliance with the National Electrical Safety Code. Rates provided in this Section do not include any applicable charges for electric power; a wireless communications provider must pay separately for such services. The City may adjust the fees and rates it adopts under this Section by not more than ten percent (10%) every five (5) years, rounded to the nearest dollar.
+
+*(Ord. No. 24060, § 1, 12-5-2018)*
+
+---
