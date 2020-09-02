@@ -1,0 +1,9 @@
+# Section 1507. Proof of insurance and indemnity.
+
+The applicant shall provide a certificate of insurance evidencing at least One Million Dollars ($1,000,000.00) of commercial general liability insurance coverage, per occurrence, while the permit is in effect, including potential claims for bodily injury, death, or disability and property damage which could occur at or be related to either the sidewalk café or table and chair area. The insurance policy shall be issued by an insurance company licensed to do business in the State of Oklahoma. Each policy shall provide by endorsement that thirty (30) days' prior written notice of cancellation shall be delivered by the insurer to the City of Tulsa, except that ten (10) days' prior written notice of cancellation shall be provided by the insurer to the City of Tulsa for nonpayment of premium. All certificates of insurance submitted must be approved by the Tulsa Planning Office. Any deficient certificates of insurance must be corrected as required by the Tulsa Planning Office. If any issue arises as to insurance coverage submitted which cannot be resolved by the Tulsa Planning Office, the matter shall be referred to the Office of the City Attorney for review and further requirements.
+
+The applicant shall agree to indemnify and hold the City of Tulsa, its officials, officers, employees, and agents harmless against any liability, claims, causes of action, judgments, or expenses, including reasonable attorney fees, resulting directly or indirectly from any act or omission of the permittee, its subcontractors, anyone directly or indirectly employed by them, and anyone for whose acts or omissions they may be liable, arising out of the applicant's use or occupancy of the public place.
+
+*(Ord. No. 23920, § 1, 5-23-2018; Ord. No. 24436, § 1, 9-2-2020)*
+
+---
