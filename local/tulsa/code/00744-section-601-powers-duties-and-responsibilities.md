@@ -1,0 +1,7 @@
+# Section 601. Powers, duties and responsibilities.
+
+C. In order to accomplish these objectives, the Commission shall advise the elected officials of the City of Tulsa and Tulsa County; make and conduct studies, surveys and investigations to provide accurate and pertinent data for orderly and constructive community development and advancement of the Hispanic/Latinx people; formulate and conduct comprehensive educational, advisory and other programs; consult and cooperate with allied organizations and agencies, both public and private; utilize the resources of individuals and groups toward improvement of intergroup relations; use all potential community forces in an effort to make more secure and extend democratic educational and cultural rights, opportunities and practices; and influence and encourage community support and involvement in pursuit of the goals and objectives as set forth herein for the benefit of the Hispanic/Latinx people of the greater Tulsa area and the general public.
+
+D. The Commission shall submit an annual report and such interim reports as it may desire to the Mayor and County Commission. The Commission shall make recommendations for improvements or legislation which may be necessary to effect the policies of the participating governmental units. It shall cooperate fully with the elected officials and officers of the City of Tulsa and Tulsa County when it is called upon to do so.
+
+*(Ord. No. 24477, § 2, 11-4-2020)*
