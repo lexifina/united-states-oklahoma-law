@@ -1,0 +1,7 @@
+# Section 200. Adoption of the ICC International Residential Code for One- and Two-Family Dwellings, 2018 Edition and as amended hereinafter.
+
+A certain document, one (1) copy of which is on file in the Office of the City Clerk, being marked and designated as the *International Residential Code for One-and Two-Family Dwellings, 2018 Edition*, as published by the International Code Council (ICC) and amended or revised as stated in Title 748 Uniform Building Code Commission—Chapter 20, is hereby adopted as a part of the Building Code of the City of Tulsa, Oklahoma, for regulating the design, construction, quality of materials, erection, installation, alteration, repair, location, relocation, replacement, addition to, or use of one-and two-family dwellings and townhouses not more than three (3) stories in height with separate means of egress in the City of Tulsa. Consistent with the adoption of this *International Residential Code, 2018 Edition*, there is hereby provided for the related issuance of permits and collection of fees. Each and all of the terms, conditions, regulations, and provisions of the *International Residential Code, 2018 Edition*, published by the ICC, as supplemented and amended, on file in the Office of the City Clerk of the City of Tulsa are hereby referred to, adopted and made a part of the Tulsa Revised Ordinances, as if fully set out in this chapter, with its amendments, as prescribed in Section 201 of this chapter and, as used in this Chapter 2, may be referred to as the "code."
+
+*(Ord. No. 24935, § 1, 10-26-2022)*
+
+---
