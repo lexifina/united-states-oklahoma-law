@@ -1,0 +1,24 @@
+# J. Determination of Sidewalk Fees.
+
+The Director of the Streets and Stormwater Department, or the Director’s successor, shall review and calculate, at least annually, the average unit cost to the City with respect to sidewalk infrastructure constructed for the City based on the lowest responsive bid(s) submitted to the City for similar work or the annual City-Wide Infrastructure Rehabilitation and Improvement Contract (or similar contract with a different title), and shall determine if the average unit costs of sidewalk infrastructure construction for fee-in-lieu purposes should be adjusted. The unit costs so calculated shall be the basis for the fee-in lieu amounts required. Eighty percent (80%) of the average unit cost of sidewalk and ADA-compliant ramp construction as determined and adjusted by the Director shall be the required fee-in-lieu amount for sidewalks on or along streets not designated as arterial streets, parkways, scenic drives, commercial/industrial streets, or collector streets in the Tulsa Metropolitan Area Major Street and Highway Plan (applicable to "Non-Arterial Sidewalk Construction" below in numerical 1 and 2 of this subsection), and one hundred percent (100%) of the average unit cost of sidewalk construction and ADA-compliant ramp construction as determined and adjusted by the Director shall be the required fee-in-lieu amount for sidewalks and for ADA-compliant ramps on or along streets designated as arterial streets, parkways, scenic drives, commercial/industrial streets, or collector streets in the Tulsa Metropolitan Area Major Street and Highway Plan and (applicable to "Arterial Sidewalk Construction" below in numerical 3 and 4 of this subsection). The existing average unit costs of sidewalk infrastructure adopted for fee-in-lieu purposes, until otherwise adjusted by the Director, are as follows:
+
+1. **Non-Arterial Sidewalk Construction**: Seven Dollars and One Cent ($7.01) per square foot for eighty percent (80%) of the average unit cost.
+2. **Non-Arterial ADA-Compliant Ramp Construction**: One Thousand Dollars ($1,000.00) each for eighty percent (80%) of the average unit cost.
+
+3. **Arterial Sidewalk Construction**: Eight Dollars and Seventy-six Cents ($8.76) per square foot for one hundred percent (100%) of the average unit cost.
+
+4. **Arterial ADA-Compliant Ramp Construction**: Twelve Hundred and Fifty Dollars ($1,250.00) each for one hundred percent (100%) of the average unit cost.
+
+**K. Creation of Separate Fund; Use of Sidewalk Fees Collected.** A separate fund or funds for fees-in-lieu collected shall be established and the funds so collected shall be accounted for based upon the fees-in-lieu collected within each Sidewalk Service Area. The fees-in-lieu so collected for a particular Sidewalk Service Area shall only be spent for public sidewalk infrastructure projects within that service area. In the case of developments spanning more than one Sidewalk Service Area, the Sidewalk fees-in-lieu collected shall be expended proportionately within each Sidewalk Service Area. Fees-in-lieu may not be used to fund repairs, maintenance, restorations, refurbishments, alterations, improvements, or fixes to existing sidewalk infrastructure that do not result in an increase or expansion in the functional service capacity of the sidewalk system which is available to serve new or expanded existing growth and development in the applicable Sidewalk Service Area. Fees-in-lieu may be used for any costs related to public sidewalk infrastructure expansion within the applicable Sidewalk Service Area.
+
+**L. Annual Report.** The Public Works Department shall provide an annual report to the City Council detailing the collection, investment and expenditure of fee-in-lieu funds as separately reported for each Sidewalk Service Area, and each public sidewalk infrastructure system project completed for each Sidewalk Service Area, as well as the estimates of the timing of system-capacity expanding improvements as such construction is funded by fees-in-lieu.
+
+**M. Termination of Sidewalk Fees.** The City may terminate the deferral of required sidewalk construction and the collection of fees-in-lieu when the system of public sidewalk infrastructure has been fully funded or developed and any expanded or modified development will have no additional impact on the public sidewalk infrastructure system.
+
+*(Ord. No. 24275, §§ 1, 2, 12-4-19; Ord. No. 24493, §§ 1—3, 12-2-2020; Ord. No. 24890, § 1, 8-10-2022; Ord. No. 25178, § 1, 11-1-2023; Ord. No. 25426, § 1, 10-16-2024)*
+
+**Editor’s note**—Ord. No. 24275, § 1, adopted December 4, 2019, repealed the former § 602, and enacted a new § 602 as set out herein. The former § 602 pertained to parkway and arterial street sidewalks—fee-in-lieu option and derived from Ord. No. 22845, § 1, 3-14-2013.
+
+---
+
+35:28
