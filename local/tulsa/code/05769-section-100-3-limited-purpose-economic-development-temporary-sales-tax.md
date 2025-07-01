@@ -1,0 +1,7 @@
+# Section 100.3. Limited Purpose Economic Development Temporary Sales Tax Levied.
+
+percent (.305%) beginning January 1, 2017, increasing to eight hundred five thousandths of one percent (.805%) on July 1, 2021, then decreasing to three hundred five thousandths of one percent (.305%) on July 1, 2025 and continuing until December 31, 2031, on which date it shall expire, for the purpose of acquiring, constructing, equipping, furnishing, operating and maintaining economic development projects in the City of Tulsa, including Arkansas River development. The said sales tax shall be in addition to the currently existing permanent sales tax of two percent (2%) and the temporary sales tax of one and one-tenth percent (1.1%), set forth in Section 100 of this Title and approved by the voters on November 12, 2013. The said tax shall be a limited-purpose tax; any and all revenue derived from it shall be deposited into a limited-purpose fund created by the City of Tulsa. All revenue derived from the said tax shall be expended by the governing body of the City of Tulsa for the purpose of encouraging economic development projects in the City, including Arkansas River development, and for paying debt service on indebtedness issued for such purposes, as set forth in detail in Title 43-K of Tulsa Revised Ordinances, "2017 Limited-Purpose Economic Development Temporary Sales Tax Policy". No revenue derived from said tax shall ever be used for any purpose other than economic development.
+
+(Ord. No. 23422, § 1, 1-28-2016, Elec. of 4-5-2016)
+
+---
