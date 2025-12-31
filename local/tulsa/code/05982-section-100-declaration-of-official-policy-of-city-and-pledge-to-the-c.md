@@ -1,0 +1,3 @@
+# Section 100. Declaration of Official Policy of City and Pledge to the Citizens.
+
+The City of Tulsa has levied the 2023 Temporary Sales Tax of ninety-five one-hundredths of one percent (.95%), Title 43 TRO Section 100.5, Ordinance No. 25041 to commence upon the expiration of the 2021 Miscellaneous Capital Improvements Temporary Sales Tax (Title 43-L TRO), that is, December 31, 2025, or when One Hundred Ninety-Three Million Dollars and No Cents ($193,000,000.00) has been collected, whichever occurs first. This tax levy will be voted on at a special election on August 8, 2023, pursuant to Title 68 Oklahoma Statutes, Section 2705.
