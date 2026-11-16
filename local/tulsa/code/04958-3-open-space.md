@@ -1,0 +1,3 @@
+# 3. Open space.
+
+Open space for a residential development area must be provided in an aggregate amount of not less than the amount of open space required by the underlying base zoning district for conventional development of a comparable number of dwelling units. Required open space must be provided on the lot containing the dwelling unit or units on which computed, or in common areas. Common open space must be designed and located so as to be accessible to the dwelling units it is intended to serve. Provisions for the ownership and maintenance of common open space as will ensure its continuity, conservation and maintenance must be incorporated in the subdivision plat or in covenants recorded in the county clerk's office.
