@@ -1,0 +1,3 @@
+# A. Notification of noncompliance.
+
+If, at any time, a development occurs which is not in accordance with the provisions of this chapter or a watershed development permit, including conditions and approved modifications thereof, a written notice to comply shall be given by the City which shall state the nature and location of the alleged noncompliance, and shall specify remedial steps necessary to bring the project into compliance. The responsible parties shall have such time as may be allowed in the written notice to correct all noted deficiencies. The time allowed shall be reasonable and shall be determined by the nature of the deficiency and whether or not it creates a nuisance or hazard.
