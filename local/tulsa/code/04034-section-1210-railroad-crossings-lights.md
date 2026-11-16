@@ -1,0 +1,3 @@
+# Section 1210. Railroad crossings—Lights.
+
+Every owner or operator of a railroad shall maintain at each grade crossing an electric light of the kind and character now in use on the streets in the City of Tulsa and shall also maintain a sufficient number of lights in and about their stations and yards to insure safety to the traveling public. In the event of the failure of any railroad company or companies to comply with such requirements, the City of Tulsa shall proceed to erect and maintain such devices and the actual cost thereof shall be taxed against the offending company and collected in the same manner as other taxes.
