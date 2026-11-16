@@ -1,0 +1,3 @@
+# A. Scope and purpose.
+
+This section includes the definitions of certain terms and charges for disposal of green waste at City owned and operated green waste disposal sites. The purpose of this section is to provide for environmentally efficient disposal of green waste and to prevent the unlawful collection and disposal of green waste contrary to the statutes of the State and the Charter and Revised Ordinances of the City. The purpose of the rates established by this section is to provide funds for the operation of that portion of a system of solid waste management developed under the provisions of 63 O.S. §§ 2251 et seq., as amended and renumbered to 27A O.S. §§ 2-10-101 et seq., providing for the regulation, collection and disposal of acceptable solid waste.
