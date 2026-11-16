@@ -1,0 +1,5 @@
+# 5. - Neighborhood Conservation District.
+
+The following properties shall have the Neighborhood Conservation District zoning classification: Blocks 1—6 and Lots 1—5 of Block 7 and all 8—10, Pleasant View Addition; Kirk’s Subdivision of Pleasant View Addition; Mossman Place Subdivision; Jones Subdivision of Pleasant View; Blocks 1—21, Guernsey Park Place Addition; Spanish Village Addition; Blocks 1—2 and Lots 1—15 of Block 3 of Seman’s University Addition; Blocks 1—2 of Albion Place Addition; and an unplatted parcel, referred to as Unplatted Parcel #1, in the southwest quarter of Section 21, Township 12N, Range 3 West, and defined as follows: beginning at the northeast corner of the southwest quarter of Section 21 and then due west approximately 1,350 feet, then due south approximately 1,520 feet, then due west approximately 1,320 feet, then due north approximately 1,520 feet, then due east approximately 1,320 feet to the point of beginning.
+
+The district is divided into tracts, the boundaries of which are provided below and shown in the following map.
