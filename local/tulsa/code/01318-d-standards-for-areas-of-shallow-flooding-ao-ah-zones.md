@@ -1,0 +1,6 @@
+# d. Standards for areas of shallow flooding (AO/AH Zones).
+
+(1) All new construction and substantial improvements of residential structures shall have the lowest floor (including basement, all electrical, mechanical, and ductwork equipment) elevated at least one (1) foot above the City determined Base Flood Elevation (BFE) or one (1) foot above the City regulatory elevation whichever is higher. Alternatively the structure together with attendant utility and sanitary facilities be designed so that
+below the base flood elevation the structure is watertight with walls substantially impermeable to the passage of water and with structural components having the capability of resisting hydrostatic and hydrodynamic loads and effects of buoyancy. A registered professional engineer shall submit a certification to the Director that the standards are satisfied. There shall be adequate drainage paths around structures on slopes to guide flood waters around and away from the proposed structures.
+
+(2) The foregoing requirements of this subparagraph are minimal requirements and shall not relieve any new construction or substantial improvements from meeting and complying with additional requirements and provisions of this chapter.
