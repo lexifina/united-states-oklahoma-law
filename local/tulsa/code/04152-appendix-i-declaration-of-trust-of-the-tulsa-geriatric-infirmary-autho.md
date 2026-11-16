@@ -1,0 +1,11 @@
+# APPENDIX I DECLARATION OF TRUST OF THE TULSA GERIATRIC & INFIRMARY AUTHORITY (SECTIONS 200 AND 201)
+
+and any other things of value, designed, adaptable to or needful for utilization in instituting, extending, enlarging, furnishing, improving, providing or supplying any of the aforementioned services and physical facilities, or any of them; to comply with the terms and conditions of any leases or other contracts made in connection with the acquiring, equipping, maintaining, regulating and/or disposing of any of the Trust Estate; and to relinquish, dispose of, rent or otherwise alienate, or otherwise make any provisions for, or take any action relating to any of the Trust Estate, including (without limitation by specification) the marketing or otherwise disposing of any of the Trust Estate which shall be deemed, by the Trustees, to be not required or in excess of the needs for executing the purposes set forth in paragraphs (a) and (b) of this Section.
+
+(e) To provide funds for the cost of financing the creation, acquisition, institution, development, operation, maintenance, regulation, administration, conservation and protection of the Trust Estate and the aforesaid services and facilities, or any of them; and in so doing (without limitation by specification) to incur indebtedness, either unsecured or secured by all or part of the Trust Estate and/or all or part of the revenues of the Authority.
+
+(f) To expend any funds coming into the hands of the Trustees as revenue or otherwise, in the enlargement, maintenance and operation of the Trust Estate and in payment of the costs and expenses of executing the purposes of the Authority, including (without limitation by specification) the payment of all indebtedness and obligations incurred for trust purposes or properly chargeable against the Trust Estate; and to distribute any residue or remainder of the said funds or any other of the Trust Estate to the Beneficiary as set forth in Section VIII of this instrument.
+
+(g) Whenever the same shall be or become material, the purposes set forth in paragraphs (a) and (b) of this Section shall be deemed the primary objectives of the Authority, and the provisions of the paragraphs thereafter shall be deemed in implementation of and collateral to said primary objectives.
+
+---
