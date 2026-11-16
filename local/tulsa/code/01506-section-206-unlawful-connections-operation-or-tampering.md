@@ -1,0 +1,9 @@
+# Section 206. Unlawful connections, operation or tampering.
+
+**A. Unlawful connections.** It shall be unlawful for any person to make any connections with any service, or to make any repairs, additions or alterations of any pipe, stop cock, stop and waste cock or any other fixture connected with or designed to be connected with the waterworks system, except in compliance with this title, and all such work must pass inspection by the plumbing inspector before being covered. A licensed plumber may have a service key which he shall keep in his possession with which he may shut off the water at the curb cock for the purpose of making repairs within the premises. No person other than licensed plumbers shall use such key, and plumbers doing work thereon shall leave the water shut off at the curb cock on all premises which are newly connected. On all other premises, the plumber shall leave the curb cock in the condition in which it was found when such work was commenced.
+
+**B. Permission to connect.** It shall be unlawful for any person to make any connection with any fixture or to connect any pipe with any main or water pipe of the City's waterworks system without first obtaining permission to do so from the Director.
+
+**C. Hydrant offense.** It shall be unlawful for any person, except a member of the Fire Department of the City of Tulsa or a person authorized by the Director or by the provisions of this title, to open, operate, close, turn on, turn off, interfere with, attach any pipe or hose to or connect anything to any gate valve, stop cock or fire hydrant belonging to the City of Tulsa, whether on private property or not.
+
+**D. Obstructing fire hydrants.** It shall be unlawful for any person to obstruct the access to any fire hydrant by placing around or upon such fire hydrant any stone, brick, lumber, dirt or other material.
