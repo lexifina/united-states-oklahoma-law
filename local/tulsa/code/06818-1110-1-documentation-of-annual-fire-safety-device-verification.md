@@ -1,0 +1,3 @@
+# 1110.1 Documentation of annual fire safety device verification.
+
+Owners of residential rental dwelling units shall annually document verification of the proper operation of fire extinguishers, fire sprinkler systems (if present), and fire alarm and detection systems (if present) and produce it upon request of the code official. If, due to building and housing codes in place at the time of construction a fire alarm and detection system was not required for a building, the applicant shall provide verification of the presence and proper operation of a smoke alarm in each residential rental dwelling unit.
