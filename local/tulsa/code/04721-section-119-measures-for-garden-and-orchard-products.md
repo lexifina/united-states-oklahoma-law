@@ -1,0 +1,5 @@
+# Section 119. Measures for garden and orchard products.
+
+When fruits, berries, other products of like character or any garden products are sold, offered or exposed for sale, either at wholesale or retail, on the public markets or anywhere in the City, in baskets, boxes, crates or other receptacles, they shall be sold, exposed or offered for sale in uniform size baskets, crates, boxes or other receptacles containing one (1) quart, one (1) pint or one-half (½) pint standard dry measure, or in multiples thereof, and in no other way; and such receptacles shall have the quantity or capacity of same stamped on the outside thereof and shall be evenly and uniformly filled throughout; provided, however, that these provisions shall not apply to fruit sold by the dozen or fractions thereof, or vegetables sold by the head or bunch; and provided further that such commodities may be sold in receptacles containing other quantities than the multiples above set out, if the receptacles have clearly and legally stamped in plain figures on the outside thereof the actual contents of same.
+
+---
