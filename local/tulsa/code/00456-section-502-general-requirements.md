@@ -1,0 +1,5 @@
+# Section 502. General requirements.
+
+**A.** Before any business sign is erected on Tulsa International Airport or R.L. Jones Jr. Airport, a tenant or subtenant shall obtain a City of Tulsa Sign Permit and approval from the Tulsa Airport Authority ("Authority"). Authority will only grant approval to businesses licensed with the Tulsa Airports Improvement Trust. Off-leasehold signage or advertising on other airport land by a tenant or subtenant is prohibited. Signs shall meet all local and state building and zoning codes and all federal requirements.
+
+**B.** An airport "tenant construction or alteration application" form shall be completed with tenant's or subtenant's business name, contact person and phone number, and submitted to the Director along with a copy of the City of Tulsa Sign Permit; one (1) set of plans showing the type of sign with dimensions; whether the sign is illuminated; a plot plan showing sign location; structural details; and means of permanent attachment. All signs shall be permanently affixed to a building, fuel dispensing facility, fuel truck or the ground within the boundaries of a leasehold area. If the sign is a ground
