@@ -1,0 +1,5 @@
+# E. Operational standards.
+
+1. ROW occupants shall maintain and operate facilities so as to provide video, audio and other signals to be delivered with signal strength and quality levels which meet the parameters specified by the FCC and any other normally accepted industry standards. ROW occupants shall construct facilities providing video service and operate and maintain them in a manner consistent with all ordinary care and all applicable laws, ordinances, construction standards and FCC technical standards. Upon request, ROW occupants shall provide City a report of the results of any FCC required proof of performance test conducted by ROW occupants.
+
+2. City shall notify ROW occupants in writing of any complaint from subscribers or of any failure of ROW occupants to comply with the terms and conditions of this permit. ROW occupants, upon receipt of such notice, shall promptly investigate the complaint and take such action as is necessary to provide video service to subscribers and to operate as required.
