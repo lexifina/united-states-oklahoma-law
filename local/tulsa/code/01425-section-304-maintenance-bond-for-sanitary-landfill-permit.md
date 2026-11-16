@@ -1,0 +1,3 @@
+# Section 304. Maintenance bond for sanitary landfill permit.
+
+Prior to the issuance of a permit for a sanitary landfill, an applicant shall submit to the Department of Finance of the City of Tulsa a maintenance bond in the basic sum of Two Thousand Dollars ($2,000.00) per acre of landfill site. Such bond shall be conditioned on the landfill site's being operated in compliance with the provisions of this chapter and shall be kept in full force and effect during the term of the permit and for three (3) years following the completion of operation of the landfill. The bond shall inure to the benefit of the City. Surety on a maintenance bond shall be a company authorized to do business in the State.
