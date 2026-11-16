@@ -1,0 +1,3 @@
+# 1303.14 Moving Buildings or Structures into the City of Tulsa from Points Outside Municipal Limits - Added.
+
+Moving buildings or structures into the City of Tulsa from points outside the municipal limits shall be approved by the code official. The code official shall collect an inspection fee as provided in Title 49, Tulsa Revised Ordinances, Chapter 3, for the round trip to and from the structure and 175 E 2nd St., Tulsa, Oklahoma. No building or structure which is destined to a point outside the corporate limits of the City of Tulsa shall be moved from a point outside the City of Tulsa on, over, along or across any street or highway in the City of Tulsa.
