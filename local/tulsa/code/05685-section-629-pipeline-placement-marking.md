@@ -1,0 +1,5 @@
+# Section 629. Pipeline placement; marking.
+
+**A.** Unless exempt pursuant to Title 15, TRO, Chapters 3 and 4, repair, installation, replacement, or any work associated with pipe or pipeline located in City rights-of-way shall be governed by the provisions of Title 11, TRO, Chapter 12 entitled: "Rights-of-Way Occupancy Management," including the need to obtain construction and occupancy permits provided for therein.
+
+**B.** All new or replacement pipe or pipelines shall be covered and must be not less than forty-eight (48) inches below the existing ground level as verified and approved by the Inspector. Prior to installation, the owner of the pipeline shall submit to the Public Works Director or his designee and the Inspector the pipeline design criteria, including but not limited to, operating pressures, pipeline gradient and elevation to sea level, location, pipe ASTM grade, pipe manufacturer, pipe wall thickness, and pipeline capacity and volume. Prior to and subsequent to installation of each segment of new or replacement pipeline, the pipe and pipeline must receive and pass an on-site inspection
