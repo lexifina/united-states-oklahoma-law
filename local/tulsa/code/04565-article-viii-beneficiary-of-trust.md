@@ -1,0 +1,11 @@
+# ARTICLE VIII BENEFICIARY OF TRUST
+
+pledges or other encumbrances of such real and personal property, buildings, improvements and other facilities owned or otherwise acquired, leased or controlled by Trustees, and by rentals, income, receipts and profits therefrom, or form any other revenues associated with the ownership, operation or control of the property of the Trust; to lease or sublease any property of the Trust, or of which the Trustees may become the owners or lessees.
+
+6. To fix, demand and collect charges, rentals and fees for the services and facilities of the Trust to the same extent as the Beneficiary might do and to discontinue furnishing of services and facilities to any person, firm or corporation, or public instrumentality, delinquent in the payment of any indebtedness to the Trust; to purchase and sell such supplies, goods, and commodities as are incident to the operation of its properties.
+
+7. To make and perform contracts of every kind, including management and operating contracts, with any person, firm, corporation, association, trusteeship, municipality, government or sovereignty; and subject to the provisions of Article VII(3) set forth above without limit as to amount to draw, make, accept, endorse, assume, guarantee, account, execute and issue promissory notes, drafts, bills of exchange, acceptances, warranties, bonds, debentures, and other negotiable or non-negotiable instruments, obligations and evidences of unsecured indebtedness, or of indebtedness secured by mortgage, deed or trust or otherwise upon any or all income of the Trust, in the same manner and to the same extent as a natural person might or could do; to collect and receive any property, money, rents, or income of any sort and distribute the same or any portion thereof for the furtherance of the authorized Trust purposes set out herein.
+
+8. The Trustees may contract for the furnishing of any services or the performance of any duties that they may deem necessary, or proper, and pay for the same as they see fit.
+
+9. To do all other acts in their judgment necessary or desirable for the proper and advantageous management, investment and distribution of the Trust Estate and income therefrom.
