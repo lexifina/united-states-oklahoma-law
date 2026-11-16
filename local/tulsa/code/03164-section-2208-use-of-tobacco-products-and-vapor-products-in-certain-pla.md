@@ -1,0 +1,3 @@
+# Section 2208. Use of tobacco products and vapor products in certain places prohibited.
+
+other mechanism, regardless of shape or size, that can be used to produce a vapor in a solution or other form. Vapor product shall include any vapor cartridge or other container with or without nicotine or other form that is intended to be used with an electronic cigarette, electronic cigar, electronic cigarillo, electronic pipe, or similar product or device and any vapor cartridge or other container of a solution, that may or may not contain nicotine, that is intended to be used with or in an electronic cigarette, electronic cigar, electronic cigarillo, or electronic device.
