@@ -1,0 +1,3 @@
+# D. Review and recommendation—Land use administrator.
+
+Following receipt of a complete application, including the required development plan, the land use administrator must prepare a report and recommendation. The report must evaluate the proposed development plan in light of all applicable standards and approval criteria. The report must also include a description of any development plan modifications or conditions of approval that would help ensure the development plan complies with applicable standards and approval criteria. The land use administrator's report must be transmitted to the planning commission before the required public hearing.
