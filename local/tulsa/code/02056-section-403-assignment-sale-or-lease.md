@@ -1,0 +1,3 @@
+# Section 403. Assignment, sale or lease.
+
+**A.** All provisions of this Ordinance and franchise which are obligatory upon or which inure to the benefit of the Grantee shall also be obligatory upon and shall inure to the benefit of its successors and assigns, and the word "Grantee" as used in this Ordinance shall include and be taken to mean not only Public Service Company of Oklahoma, but also its successors and assigns. Subject to the provisions of this subsection and Subsection 403.B below, Grantee may assign all or a portion of its rights and/or obligations under the provisions of this Ordinance and franchise. Any assignment by Grantee shall be in
