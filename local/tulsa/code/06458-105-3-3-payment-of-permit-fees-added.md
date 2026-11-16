@@ -1,0 +1,3 @@
+# 105.3.3 Payment of Permit Fees - Added.
+
+Upon acceptance of application for a permit, an application fee shall be paid. The permit and associated documents shall then be reviewed and, upon approval, the applicant shall be notified the permit is ready and advised of what remaining fees are due. In order for the permit to be valid, all fees shall have been paid in full and the permit posted at the job site prior to beginning construction. Payments for permits shall be due upon notification to applicant that the permit has been approved and is ready to be issued. Any permit not paid within thirty (30) days after notification may be deemed void by the code official and the application fee shall then be forfeited.
