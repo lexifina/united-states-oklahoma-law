@@ -1,0 +1,3 @@
+# B. A person responsible for a child who is six (6) years of age or younger, or a caretaker of a vulnerable adult as defined by Section 10-103 of Title 43A of the Oklahoma Statutes, shall not leave that child or vulnerable adult unattended in a motor vehicle if the conditions, including, but not limited to, extreme weather, inadequate ventilation, or hazardous or malfunctioning components within the vehicle present a risk to the health or safety of the unattended child or vulnerable adult.
+
+C. It shall not be considered a violation of this ordinance if the child or vulnerable adult is accompanied in the motor vehicle by a person at least twelve (12) years of age who is not mentally incompetent as defined by Section 1-103 of Title 43A of the Oklahoma Statutes.
