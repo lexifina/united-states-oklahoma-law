@@ -1,0 +1,3 @@
+# Section 313. Right to renegotiate Franchise (reopener).
+
+A. If, after acceptance of this Ordinance, any legislation, rule, regulation, or regulatory order is enacted that significantly restructures the natural gas utility industry in a manner that affects the compensation provided to the City or paid by Grantee or rights granted to Grantee or the City, then either party, on the sixtieth month anniversary of the effective date of this franchise and every sixtieth month anniversary thereafter, may request renegotiation of the franchise by giving thirty (30) calendar days written notice to the other.
