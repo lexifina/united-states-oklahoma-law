@@ -1,0 +1,9 @@
+# Section 5. - Acquisition of Property.
+
+Said City shall have power within and without its territorial limits and boundaries to construct, condemn and purchase, acquire, lease, improve, add to, maintain, and conduct and operate, in whole or in part, water works, including water pipe lines and pump stations, light plants, telephone systems, power plants, transportation systems, heating plants, incinerating and sewage disposal plants, airports, parks, playgrounds, cultural and recreational facilities, and any other public utilities or works or ways local in use, including all land and easements deemed necessary for such purposes, and everything required therefor for the use of said City and the inhabitants thereof, and any such systems, plants, property, works or ways, or any contracts in relation or connection therewith that may exist and which said City may desire to purchase, in whole or in part, may be purchased or acquired, in whole or in part, by said City, which may enforce such purchase by proceedings at law or in equity by right of eminent domain, and said City shall have the power to issue bonds upon the vote of the electors as may be authorized or limited by the Constitution and laws of the State at any special or general election in any amount necessary to carry out any of said powers or purposes, said amount being alone limited by the Constitution and the laws of the State of Oklahoma, and by other provisions of this Charter.
+
+Provided, however, that the power to condemn shall not be exercised for the purpose of acquiring such utilities now existing and operating under franchises granted by the City, except under the terms of said franchises.
+
+Provided, further, that the same exemption from the power to condemn may be embodied in any franchise for any other public service or public utility corporation that may hereafter be submitted to a vote of the people.
+
+(Charter, 3-14-1911; am. 4-2-1957)
