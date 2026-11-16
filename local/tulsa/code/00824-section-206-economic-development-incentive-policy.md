@@ -1,0 +1,3 @@
+# Section 206. Economic Development Incentive Policy.
+
+**A. Scope.** This section shall apply to the appropriation of funds derived from sales tax ordinances and offered to third parties for the purpose of incentivizing economic development. This includes but is not limited to the Downtown Development and Redevelopment Fund, Economic Development Infrastructure Fund, Retail Incentive Policy, Retail Revolving Loan Fund, Affordable Housing Trust Fund, and any changes thereto, as well as any new economic incentive programs developed for the purpose of incentivizing economic development or similar purposes that are supported in whole or
