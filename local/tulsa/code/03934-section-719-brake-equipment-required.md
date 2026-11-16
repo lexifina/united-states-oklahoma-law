@@ -1,0 +1,7 @@
+# Section 719. Brake equipment required.
+
+**A.** Every motor vehicle, other than a motorcycle or motor-driven cycle when operated upon a street or roadway shall be equipped with brakes adequate to control the movement of and to stop and hold such vehicle, including two (2) separate means of applying the brakes, each of which means shall be effective to apply the brakes to at least two (2) wheels. If these two separate means of applying the brakes are connected in any way, they shall be so constructed that failure of any one part of the operating mechanism shall not leave the motor vehicle without brakes on at least two (2) wheels.
+
+**B.** All motorcycles and motorscooters, except on actual trail rides conducted outside the public streets and roadways, shall be equipped with brakes adequate to control the movement of such vehicles, to stop and hold such vehicles, including two (2) separate means of applying the brakes: one (1) means shall be effective to apply the brakes to the front wheel, and one (1) shall be effective to apply the brakes to the rear wheels. All such vehicles shall be equipped with a stop lamp on the rear of the vehicle which shall display, when lighted, a red or amber light, or any shade of color between red and amber, visible from a distance of not less than one hundred (100) feet to the rear in normal sunlight and which shall be actuated upon application of the service brake.
+
+---
