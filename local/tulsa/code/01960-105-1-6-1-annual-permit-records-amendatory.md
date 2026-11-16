@@ -1,0 +1,3 @@
+# 105.1.6.1 Annual permit records-Amendatory.
+
+The person to whom an annual permit is issued shall keep a detailed record of alterations made under such annual permit. The building official shall have access to such detailed records of alterations at all times. At the completion of the entity's annual permit term, the applicant shall file such detailed records of alterations with the building official. Pursuant to the authority of 59 O.S. § 1000.25, the building official shall collect fees for each individual permit which is part of the annual permit once the detailed records are submitted and remit such fees to the OUBCC.
