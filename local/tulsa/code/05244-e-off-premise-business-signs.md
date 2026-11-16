@@ -1,0 +1,5 @@
+# E. Off-premise business signs.
+
+Off-premise business signs may be approved for multi-tenant developments only when such developments are included in a mandatory development plan (See Section 70.040). The authority to approve off-premise business signs is intended to be used only when the location of the identified business or activity precludes placement of a sign that is visible to motorists and pedestrians along the highest (traffic) volume street that provides access to the subject development and when the result of the approval will be in keeping with the stated purposes of this chapter (Subsection 60.010A.). The intent of this off-premise business sign authorization is to provide flexibility in overcoming the locational and visibility challenges of lots within a mandatory development plan area, not to allow an overall increase in the amount of signage allowed or encourage a proliferation of signs within the area covered by the mandatory development plan. Any waiver, modification, or variance to the regulations of Subsection 60.040E. is considered a use variance and is thereby prohibited in accordance with Subsection 70.130B.1.
+
+---
