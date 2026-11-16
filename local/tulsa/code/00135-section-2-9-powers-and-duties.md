@@ -1,0 +1,5 @@
+# Section 2.9. Powers and duties.
+
+The Tulsa Utility Board may exercise full, complete and exclusive rights, powers, and duties in performing each and all and every of the things to be done and performed in the construction, extension, improvement, operation, management, and maintenance of the waterworks system and system of sanitary sewers and sewage disposal plants of the city. It shall be the mandatory duty of the Tulsa Utility Board to fix and establish rates and prices for services rendered and commodities sold sufficient to meet the mandatory provisions elsewhere provided in this Article and it shall be the mandatory duty of the Council to approve all such rates and prices herein authorized to be fixed and established by the Tulsa Utility Board. The Tulsa Utility Board may enter into such contracts necessary for the performance of its duties and may appoint, employ, and contract for the services of superintendents, attorneys, managers, hydraulic, civil and management engineers, and such employees necessary for the performance of its duties, all subject to the approval of the Mayor.
+
+---
