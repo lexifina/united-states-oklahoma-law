@@ -1,0 +1,3 @@
+# 1303.2 Equipment Identification - Added.
+
+All prime movers, tractors, trucks and other motorized vehicles owned, leased, rented, borrowed or otherwise under the control of a licensed house mover and being used for the preparation of, or moving of a building or structure shall be plainly identified by the name and municipal license number of the house mover displayed on the door panels of such vehicle at all times. Identification markings shall consist of numbers and letters not less than two (2) inches in height and of a contrasting color. All moving beams and moving dollies shall be marked with the owner's name which shall be painted, stenciled, branded or bead welded on each item in letters not less than two (2) inches in height.
