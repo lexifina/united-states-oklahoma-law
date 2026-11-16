@@ -1,0 +1,3 @@
+# B. Time requirements for filing.
+
+All agendas of the City Council or of a board, commission, trust or authority of the City of Tulsa shall be filed with the Tulsa City-County Library within twenty-four (24) hours of the posting of the agenda pursuant to the Oklahoma "Open Meeting Act." All minutes of meetings kept by the City Council or by a board, commission, trust or authority of the City of Tulsa in compliance with the Oklahoma "Open Meeting Act" shall be filed with the Tulsa City-County Library within five (5) days (excluding Saturdays and Sundays and holidays legally declared by the State of Oklahoma) after approval of the minutes by the Council or by the respective board, commission, trust or authority.
