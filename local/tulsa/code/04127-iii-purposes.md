@@ -1,0 +1,7 @@
+# III. PURPOSES
+
+The purposes of this Trust are:
+
+**(a)** To institute, furnish, provide and supply to the inhabitants, owners and occupants of property, and to industrial, commercial and mercantile establishments and enterprises in the presently unincorporated areas of Tulsa County any or all improvements, services and physical facilities for the safeguarding of public health, the protection of persons and property, and the conservation and implementation of public welfare, of such kinds and characters that the same may be an authorized or proper function of the Beneficiary of this Trust, or by law made subject to the supervision of its governing body or of its officers, which said improvements, services and physical facilities may be supplementary or wholly extraneous to any such improvement, service or physical facility that presently is, or hereafter may be furnished, provided or supplied by or under the supervision of the Beneficiary.
+
+**(b)** For the furtherance of the greater convenience and welfare of the Beneficiary County of Tulsa, and any municipalities which are components of the Beneficiary, and the citizens of any thereof, to provide and/or to aid in the providing and/or to participate in the providing to the Federal Government, the State of Oklahoma, Tulsa County, any Beneficiary Municipality, the School District in which the latter are located and/or to any agency or instrumentality of either or any of them, or to any one or more of them, facilities and services of any and all kinds convenient or
