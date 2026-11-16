@@ -1,0 +1,3 @@
+# A. Disclosure.
+
+The Agent, or any officer or employee of the City shall disclose in writing a financial interest in any company or business submitting a bid for a purchase order or contract within the purview of this chapter. Such disclosure shall be filed with the City Clerk immediately upon the Agent, employee or officer having knowledge that a bid will be or has been submitted to the City. Such disclosure shall reference the company or business in which the financial interest exists and shall identify the bid submitted or to be submitted. Upon receipt, the City Clerk shall forward copies of all such disclosures to the Agent, or if the disclosure is from the Agent, the City Clerk shall forward copies of all such disclosures to the Director of Finance.
