@@ -1,0 +1,5 @@
+# Section 2301. Definitions.
+
+**Use of Words and Phrases.** As used in this chapter, unless the context or subject matter clearly requires otherwise, the words or phrases defined in this section shall have the indicated meanings.
+
+**A. Commissary** shall mean an approved facility that provides support services for specific required functions of a mobile vendor. Any food establishment permitted or licensed by a regulatory agency, such as a catering operation, restaurant, grocery store or similar establishment or any otherwise approved facility in which food, containers or supplies are kept, handled, prepared, packaged or stored can be considered a commissary. When not required at the mobile vendor, commissaries may provide a three (3) compartment sink for washing, rinsing and sanitization of equipments/ utensils in addition to hand wash and rest room facilities. Services required of the commissary will be based on the food sold and the mobile vendor type and capabilities. A private residence may not be used as a commissary.
