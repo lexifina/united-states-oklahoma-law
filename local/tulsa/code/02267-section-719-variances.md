@@ -1,0 +1,3 @@
+# Section 719. Variances.
+
+Any person seeking a variance from the Clean Air Code shall do so by filing a petition for variance with the Director of Health. The Director shall promptly investigate such petition and make a recommendation to the Review Board as to the disposition thereof. Upon receiving the recommendation of the Director, the Review Board shall set a date for public hearing thereon and shall prescribe the length and type of notice to be given by the petitioner. Such hearing shall be held as provided above, except the burden of proof shall be on the petitioner. The Review Board may grant individual variances beyond the limitations prescribed in this code.
