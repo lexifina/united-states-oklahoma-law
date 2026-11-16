@@ -1,0 +1,3 @@
+# 1. Adjustments due to street paving or grading.
+
+All service pipe shall be laid not less than thirty (30) inches from the surface of the ground where the street grade is already established. In the event that the street grade has not been established, all service pipe shall be laid, insofar as can be determined, in such manner as to avoid its being damaged or displaced upon the grading and paving of the street. The Director shall readjust all service connections in conflict with such future grading and paving and shall have such access on private property as shall be necessary to maintain such pipe during construction. Owners of premises shall readjust their house service from the end of the City's service or meter.
