@@ -1,0 +1,11 @@
+# Investment of Trust Fund
+
+**4.1 Investment of Trustees' Account.** Except as specified below or as required by the Plan, the Board shall invest and reinvest the principal and income of the Trustees' Account.
+
+**4.2 Investment of Investment Manager's Account.** The Investment Manager's Account shall be invested as directed in writing by the Investment Manager, provided the direction accords with this Agreement, the Plan and applicable law.
+
+**4.3 Purchase of Insurance Contracts.** Subject to the Plan, the Board may apply for and purchase from responsible insurance companies such life insurance, retirement annuity, retirement income or other contracts issued by insurance companies and may exercise at any time or from time to time the rights of the absolute owner of such contracts or which may be granted pursuant to such contracts and may collect, receive, settle for and disburse the benefits of all such contracts as and when entitled to do so pursuant to the provisions thereof, and to execute all necessary receipts and annuities and other contracts issued by insurance companies as are purchased pursuant to the Plan and deal with such contracts in any manner as may be necessary pursuant to the terms and provisions of the Plan and this Agreement.
+
+**4.4 Commingled Funds.** Declarations of Trust executed by a Custodian or by a bank appointed by the Board as Investment Manager and creating commingled investment funds are hereby made a part of this Agreement; provided that said Declarations of Trust comply with the Rules and Regulations of the Comptroller of the Currency, if necessary, and the laws of any state having jurisdiction thereover and have, where appropriate, been approved by the Internal Revenue Service. Notwithstanding any other provision of this Agreement, the Board may cause all or any part of the moneys of this trust to be commingled with moneys of trusts created by others and invested as part of the above described commingled funds and moneys of this trust so added to said funds at any time shall be subject to all the provisions of the applicable Declaration of Trust as it is amended from time to time.
+
+The Board may, from time to time, withdraw from such commingled trust all or such part of the Trust Fund as the Board may deem advisable.
