@@ -1,0 +1,5 @@
+# Section 1200. Intent and purpose.
+
+**A.** In order to provide for the public health, safety and welfare of the citizens of the City of Tulsa, as well as to ensure the structural integrity of the City's streets and related infrastructures; to minimize the disruption to the traveling public; and to ensure costs incurred by the City to acquire, maintain and manage the rights-of-way are properly allocated among the various users of the rights-of-way, the City hereby establishes standards for authorizing and managing the placement of facilities in rights-of-way; performing installation, maintenance and other work in the rights-of-way; and appropriately recovering costs incurred by the City related to such activities.
+
+**B.** It is the intent of this chapter to charge those persons that own, manage, operate or control the facilities located in the rights-of-way a fee based upon the proportion of facilities they have in the rights-of-way to the amount of costs the City of Tulsa incurs in acquiring and maintaining the rights-of-way. It is not the intent of this chapter to collect fees from resellers, even though they may use facilities in the rights-of-way. It is
