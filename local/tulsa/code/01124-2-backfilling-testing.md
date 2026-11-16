@@ -1,0 +1,3 @@
+# 2. Backfilling/Testing.
+
+Excavations shall be promptly backfilled according to standards on file with the Director of Public Works and the earth shall be restored to original grade to assure no hazard to vehicular, animal or pedestrian traffic. The permittee shall perform all necessary compaction tests in accordance with the latest design and construction specifications approved and disseminated by the Director of Public Works setting forth requirements for backfill and paving cut repairs (e.g., standard concrete pavement cut and repair; standard asphalt pavement cut and repair, etc.). All test reports shall be submitted to the Public Works Director.
