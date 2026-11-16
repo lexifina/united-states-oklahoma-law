@@ -1,0 +1,11 @@
+# 1303.16 Required Right-of-Way Passage Clearance; Obstructions in Right-of-Way - Added.
+
+Authorization obtained under this code for the use of public rights-of-way is conditioned upon observance of the following minimum requirements:
+
+1. **Movement on Certain Streets Restricted.** A building or structure shall not be moved on, over, along or across any street or highway which is designated as either a primary or secondary arterial street on the City of Tulsa Major Street and Highway Plan, unless such building or structure shall be of a width so that there shall be an unobstructed passageway of at least ten (10) feet in width for vehicular traffic at all times during the movement of vehicular traffic in such street or highway.
+
+2. **Poles and Wires.** Whenever it is necessary to raise or cut any overhead wire or cable to facilitate the moving of any structure, it shall be the duty of the house mover to give the overhead wire or cable right-of-way user owning, maintaining, or operating such poles, wires or cables at least twelve (12) hours written notice of when and where the removal of such poles or the raising or cutting of such wires or cables will be necessary. In cases where the wires or cables to be raised or cut contain either fire or police telephone or alarm systems, the Fire or Police Chief, as appropriate, shall be notified. After service of the required notice, it shall be the duty of the overhead wire and cable right-of-way user owning, operating or maintaining such poles, wires or cables to furnish competent workers to remove such poles or to raise or cut such wires or cables. The licensed mover shall be responsible for paying all actual expenses incurred by any overhead wire and cable right-of-way user in removing, raising or cutting any poles, wires or cables.
+
+3. **Trees and Fixtures.** No tree on any street shall be injured or removed nor the branches of any tree cut or trimmed without the prior consent of the affected property owner.
+
+4. **Obstruction of Railway Tracks.** If it is necessary to move any building or structure across any railway tracks, it shall be done in such a manner and at such time as to eliminate any interference with the operation of trains.
