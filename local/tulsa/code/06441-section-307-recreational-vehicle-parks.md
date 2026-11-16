@@ -1,0 +1,9 @@
+# Section 307. Recreational vehicle parks.
+
+**A. Recreational vehicle park zoning clearance.** No recreational vehicle (RV) park shall be constructed, maintained, used or occupied within the city limits of the City of Tulsa unless and until a zoning clearance permit and an RV park permit have been applied for, an annual permit fee as set forth in Title 49, Tulsa Revised Ordinances has been paid and the permit has been issued by the code official.
+
+**B. Site plan required.** No recreational vehicle park permit shall be issued to any person until a site plan of the proposed park is filed with and approved by the code official of the City of Tulsa. Such site plan shall show compliance with all requirements of this chapter for recreational vehicle parks. The site plan shall be drawn to scale and of sufficient detail to show compliance with all requirements of this chapter.
+
+**C. Auxiliary facilities.** Recreational vehicle parks shall have permanent service buildings for laundry, toilet and bath or shower facilities. Such service buildings shall be located no closer than fifteen (15) feet and no farther than six hundred (600) feet from any recreational vehicle space. Permanent service facilities shall have adequate supplies of both hot and cold water, shall be adequately lighted at all times, shall be constructed of moisture resistant materials to permit frequent cleaning and washing and shall be heated in winter.
+
+**D. Toilet facilities.** Separate toilet facilities shall be provided for males and females. One (1) flush type water closet, one (1) lavatory and one (1) shower facility shall be provided for each sex in all parks having nine (9) or fewer spaces. One (1) additional water closet, lavatory and shower facility shall be provided for each sex for each additional thirty (30) spaces or fraction of this number.
