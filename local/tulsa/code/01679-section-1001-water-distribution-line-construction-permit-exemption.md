@@ -1,0 +1,11 @@
+# Section 1001. Water distribution line—Construction permit exemption.
+
+A. **Purpose.** The purpose of this section is to qualify for exemptions from the Department of Environmental Quality (DEQ) construction permit requirement for water systems, pursuant to Chapter 625 of the Oklahoma Administrative Code, entitled "Public Water Supply Construction Standards," adopted by the Board of Environmental Quality on May 26, 1994. Water distribution lines not larger than twelve (12) inches in diameter are the only mains eligible for the exemption from the requirements of issuance of state construction permits. All water distribution lines/systems constructed in whole or in part with funds from the United States EPA and/or with funds administered by the DEQ shall not be exempted from the requirement of obtaining a state construction permit.
+
+B. **Systems and connection requirements.** The municipal water systems and any water distribution line or connection thereto shall be constructed in compliance with the applicable regulations, rules and requirements of the DEQ or the ordinances, regulations, rules and requirements of the City, whichever standard is more stringent.
+
+C. **Approval required.** All water distribution lines to be connected to the municipal water system shall be approved by the Director prior to actual construction.
+
+D. **Approval withheld.** Approval shall be withheld if the water treatment plant, pump station or distribution main to which the water distribution line is to attach has reached or, with the addition of the proposed water distribution line, would reach treatment or hydraulic capacities. Further, approval shall also be withheld if the water distribution line does not meet or exceed the standards of the DEQ and the City, or may be withheld for any other reason.
+
+E. **Review and approval of plans and specifications for connection to systems.** Prior to construction, plans and specifications for water distribution line shall be reviewed, approved and signed by a professional engineer licensed by the State of Oklahoma and designated by the Director as being in responsible charge of such connections to the municipal water systems. All approved plans and specifications shall be signed by the designated professional engineer, in responsible charge, indicating approval to proceed
