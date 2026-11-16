@@ -1,0 +1,3 @@
+# 105.3.6.3 Licensing - Added.
+
+All fire alarm and fire sprinkler systems governed by this code shall be installed, inspected and repaired by licensed firms and technicians in compliance with occupational licensing laws and regulations promulgated by the Oklahoma Department of Labor, and published in the Oklahoma Administrative Code (OAC), Section 380:75. All fire extinguisher systems governed by this code shall be installed, inspected and repaired by licensed firms and technicians in compliance with occupational licensing laws and regulations promulgated by the Oklahoma State Fire Marshal Commission, and published in the Oklahoma Administrative Code (OAC), Section 265:50.
