@@ -1,0 +1,3 @@
+# 2. Application Documents.
+
+An applicant for an Animal Count Exemption permit shall submit to the Director of Finance the Exemption Permit application form, the name(s), descriptions and photo(s) of each animal at the residence for which the application is being made, and for the immediate family member exemption under subparagraph 117.A.1.c, copies of military deployment orders, official record of incarceration, or death certificate. For mental or physical illness or infirmity exemption under subparagraph 117.B.1.a, a letter from the family member’s physician or case worker stating why the family member is no longer able to care for the animal. The letter shall be signed by a physician or case worker.
