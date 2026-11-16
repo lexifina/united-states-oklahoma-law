@@ -1,0 +1,5 @@
+# Section 2.9. Emergency procedure.
+
+When the Council shall determine it necessary for the public safety to immediately repair any sidewalk, driveway return, or curb, the Council may declare by resolution an emergency and make such repairs. The Council shall order the owner or occupant of the property abutting the sidewalk, driveway, or curb to make such emergency repairs within three (3) days after the service of the order. If the owner or occupant cannot be found, the order may be served by posting a copy thereof upon the property abutting the sidewalk, driveway, or curb to be repaired. If the repairs are not made in accord with the order, the city may repair the sidewalk, driveway return, or curb or award a contract for the repair without advertisement. The cost of the repairs shall be assessed against the abutting property as provided by this Article for sidewalk assessments; provided, assessments of three hundred dollars ($300.00) or less shall be payable in one (1) installment.
+
+---
