@@ -1,0 +1,23 @@
+# VIII. BENEFICIARIES
+
+(a) The term "Beneficiaries" as used in this instrument collectively and severally shall denote the corporate government entities for which the Authority shall be furnishing
+and providing, or proposes to furnish and provide the services and facilities described in Section III of this instrument, or any part thereof, and which shall have accepted beneficial interest under this instrument as provided by law, as follows:
+
+1. The initial Beneficiaries hereunder shall be the incorporated cites of Tulsa, Oklahoma, and Broken Arrow, Oklahoma, and Jenks, Oklahoma, and the Town of Bixby, Oklahoma.
+
+2. Additional municipal corporations, counties, or other governmental entities may become component Beneficiaries of the Trust if the Trustees shall determine that the services and facilities furnished and provided by Authority can be extended to such entities in a manner consistent with the purposes of the Authority as set forth in Section III of this instrument; but first, each such entity shall accept beneficial interest hereunder in the manner provided by law. In each such event, the Trustees shall execute an instrument designating such entity as a component Beneficiary hereunder, and fixing its correlative privilege to distributions; and the requisite acceptance thereof shall be endorsed thereon, and the said instrument shall be filed for record in each place in which this instrument is, or thereafter shall be recorded. In any such event, each said entity shall have the same status as a primary Beneficiary as though designated by name therein.
+
+3. In the event that any corporate governmental entity shall succeed any Beneficiary in governmental authority, in respect to the general scope of the Authority purposes whereby any component entity became such, then that successor shall succeed the former to beneficial interest hereunder ipso facto, and the Trustees shall cause to be filed for record, in each place in which this instrument is or thereafter shall be recorded, an instrument evidencing such succession.
+
+(b) The Beneficiaries or any component entity thereof shall have no legal title, claim or right to the Trust Estate, or any part thereof, other than as provided by presently existing law relating to the title and interest of a beneficiary in trust property; neither shall the Beneficiary or any component entity thereof, as such, have any authority, power or right whatsoever to do or transact any business whatsoever for, or on behalf of, or binding upon the Trustees or upon the Trust Estate; neither shall the Beneficiary or any component entity thereof, as such, have any right to control or direct the actions of the Trustees in respect of the Trust Estate, or any part thereof; nor shall the Beneficiary or any component part thereof have any right to demand or require a partition or distribution of the Trust Estate, or any thereof. The Beneficiary shall be entitled solely to the benefits of this trust, as administered by the Trustees hereunder, and at the termination of this trust, as provided hereinafter, the Beneficiary shall receive the residue of the Trust Estate in such proportions as is hereafter specifically provided, and not otherwise.
+
+(c) Distributions of money and/or property, both interim and final, shall be made as follows, and not otherwise:
+
+1. The pro-rata interest of each of the principal Beneficiaries shall be determined by the Trustees based upon their contribution to the Trust or contributions made on either or both Beneficiaries behalf by other parties and the same shall be recorded in the records of the Trust and any changes in the proportional right to distribution shall be recorded as they occur. Until there shall be additional Beneficiaries as
+provided above all distribution shall be made among the primary Beneficiaries in accordance with their designated pro-rata interest. Distributions to the Beneficiaries shall be for governmental purposes only.
+
+2. In the event that additional Beneficiaries are added as above provided, the pro-rata interest of each Beneficiary to distribution shall be set forth in the instrument wherein they become Beneficiaries. Any change in the pro-rata distribution shall be recorded in the records of the Trust as such changes occur based upon contribution to the Trust by the Beneficiaries or other parties on behalf of the Beneficiaries.
+
+3. Where the distribution shall involve property, either real, personal and/or mixed, any joint use facility shall be distributed to the joint users and any facility not a joint use facility shall be distributed to the Beneficiary within whose political boundaries it is located.
+
+---
