@@ -1,0 +1,3 @@
+# 110.1.2 Hearing Officer.
+
+There is hereby appointed a Hearing Officer and alternate Hearing Officers who shall conduct the hearings and perform the duties set forth herein. The Municipal Court Administrator (Municipal Court Clerk) is appointed and shall serve as the Hearing Officer. The Hearing Officer shall appoint and designate one alternate to serve in the Hearing Officer's absence from one of the division head positions in the Municipal Court. The Mayor shall appoint and designate a second alternate Hearing Officer from the Mayor's staff to serve in the absence of the Hearing Officer and the first alternate.
