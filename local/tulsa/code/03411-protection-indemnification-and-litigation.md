@@ -1,0 +1,6 @@
+# Protection, Indemnification and Litigation
+
+**8.1 Limitation of Liability.** Neither the City, its agents, the Board nor an Investment Manager shall be liable for the making, retention or sale of any investment, nor for any loss to, or diminution of the Trust Fund, unless due to its own negligence, misconduct or lack of good faith.
+
+**8.2 Reliance Upon Written Communications.** Any Investment Manager shall provide the Board and Custodian with a written certification identifying the person or persons authorized to give instructions or directions on its behalf, and such certification shall be effective until a written revocation is filed with the Board and Custodian. The Board and Custodian may rely upon any written communication by such persons with respect to any instruction or direction of the Investment Manager and in continuing to rely upon such written communication until a subsequent written communication is filed with the Board and Custodian. The Board may act upon any instrument, written communication or paper believed by the Board to be genuine and to be signed or presented by the proper person or
+persons, and the Board shall be under no duty to make any investigation or inquiry as to any statement contained in any such writing, but may accept the same as conclusive evidence of the truth and accuracy of the statements therein contained.
