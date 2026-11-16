@@ -1,0 +1,3 @@
+# 1303.13.3 Motor Escort and Police Escort Required - Added.
+
+Each building or structure requiring a permit to be moved shall be escorted by a Motor Escort service and Police Escort at all times while traveling on any public street or right-of-way within the City of Tulsa. The Police Escort is to be arranged through the Special Events Coordinator. Associated fees incurred with such service will be handled through the Special Events Office, separate from the moving permit fees. City of Tulsa personnel will provide escort on an "as needed" basis as determined by City of Tulsa Traffic Engineering. When this escort is required, an hourly fee plus mileage shall be collected to defray expenses incurred by the City, as provided in Title 49, Tulsa Revised Ordinances, Chapter 3.
