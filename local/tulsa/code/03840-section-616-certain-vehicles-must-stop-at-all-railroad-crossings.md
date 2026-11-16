@@ -1,0 +1,3 @@
+# Section 616. Certain vehicles must stop at all railroad crossings.
+
+**A.** The driver of any motor vehicle carrying passengers for hire, any school bus carrying any school child or of any vehicle carrying explosive substances or flammable liquids as a cargo or part of a cargo, before crossing any track or tracks of a railroad, shall stop such vehicle within fifty (50) feet but not less than fifteen (15) feet from the nearest rail of such railroad and while so stopped shall listen and look in both directions along such track for any approaching train and for signals indicating the approach of a train, except as hereinafter provided, and shall not proceed until he can do so safely. After
