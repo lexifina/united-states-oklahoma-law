@@ -1,0 +1,3 @@
+# C. Maximum area.
+
+Signs allowed in the OH district may not exceed forty-eight (48) square feet in area or 0.50 square feet of sign area per linear foot of street frontage, whichever is greater, but in no case may a sign in an OH district exceed two hundred twenty-five (225) square feet in area. Signs allowed in all other O districts may not exceed thirty-two (32) square feet in area or 0.30 square feet of sign area per linear foot of street frontage, whichever is greater, but in no case may the sign exceed one hundred fifty (150) square feet in area. The maximum sign area calculation must be based on the street frontage to which the sign is oriented.
