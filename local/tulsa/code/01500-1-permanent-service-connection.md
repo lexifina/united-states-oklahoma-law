@@ -1,0 +1,3 @@
+# 1. Permanent service connection.
+
+When application is made for water service for a premise abutting upon a street upon which there is a main, after payment of the connection fees and execution of a contract, the owner shall employ a City certified service installation contractor for the service installation. The service shall be connected to the main by extending the piping at right angles from the main toward the property line to a point designated by the Director. The City's service installation contractor shall be responsible for workmanship and materials associated with the service installation for a period of one (1) year, after which it shall be maintained by the City of Tulsa.
