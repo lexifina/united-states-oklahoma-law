@@ -1,0 +1,5 @@
+# SCHEDULE I
+
+Harvard Avenue to the centerline of East 57th Street South; thence west along the centerline of East 57th Street South to the centerline of South Evanston Place; thence south along the centerline of South Evanston Place to the centerline of East 58th Street South; thence west along the centerline of East 58th Street South to the centerline of South Evanston Avenue; thence south along the centerline of South Evanston Avenue to the centerline of East 61st Street South; thence west along the centerline of East 61st Street South to the center of the Arkansas River; thence north along the center of the Arkansas River to the centerline of the West 21st Street Bridge; thence northeast along the centerline of the West 21st Street Bridge to the centerline of East 21st Street South, also being the North line of Section 13, Township 19 North, Range 12 East; thence east along the centerline of East 21st Street South to the centerline of South Harvard Avenue which is the point of beginning.
+
+---
