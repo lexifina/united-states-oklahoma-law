@@ -1,0 +1,7 @@
+# B. Member organizations.
+
+The fifteen (15) member organizations shall be organizations whose primary missions are the advancement of American Indian culture and heritage and/or the provision of services to American Indians. Ten (10) member organizations shall be appointed by the Mayor of the City of Tulsa, subject to the confirmation by the City Council, and five (5) may be appointed by the Board of County Commissioners. Existing Indian organizations within the Greater Tulsa Area, including new organizations, may request membership on the Commission by letter addressed to the Chairman of the Commission.
+
+1. **City of Tulsa appointees.** On or before February 1, 1991, the individual members of the Commission may recommend to the Mayor in writing Indian organizations for membership to the Commission. On or before March 1, 1991, the Mayor shall appoint, subject to confirmation by the City Council, ten (10) Indian organizations for membership to the Commission. In making such appointments the Mayor shall consider Indian organizations which represent the greatest number of Native Americans within the Greater Tulsa Area or bring greater diversity to the Commission. The Mayor shall further consider and give preference to the Indian organizations which are represented on the Commission at the time such appointments are made.
+
+2. **Tulsa County appointees.** Five (5) organizations may be appointed by Tulsa County pursuant to a resolution adopted by the Board of County Commissioners.
