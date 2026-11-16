@@ -1,0 +1,3 @@
+# A. Collective Bargaining
+
+shall mean the performance of the mutual obligation of the representative of the City of Tulsa and the exclusive representative of classified employees in an appropriate governmental unit of the City to meet at reasonable times and confer in a good faith effort to reach agreement with respect to the conditions of employment affecting such employees and to execute, if requested by either party, a written document incorporating any collective bargaining agreement reached, except that such obligation shall not compel either party to agree to any proposal or to make any concession.
