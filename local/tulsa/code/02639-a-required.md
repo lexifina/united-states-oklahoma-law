@@ -1,0 +1,3 @@
+# A. Required.
+
+No utility vehicle may be operated on any public street, road and highway within the City or on property controlled by the City unless the utility vehicle has first been registered with the City. The registration shall be renewed on a biennial basis thereafter in accordance with the provisions of this section. To evidence the registration, the owner shall be issued a biennial permit that shall be displayed in a prominent, visible place on the rear fender of the utility vehicle or at such other place on the vehicle as may be approved by the City. The permit may contain a registration number assigned for the particular utility vehicle and may contain an expiration date.
