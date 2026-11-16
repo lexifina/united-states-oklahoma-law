@@ -1,0 +1,3 @@
+# Section 114. Sales tax permit number required.
+
+avocation, profession, business or occupation for which a license is required by the City of Tulsa, shall, as a condition precedent to the issuance of such license, submit proof that a valid sales tax number has been issued by the state of Oklahoma. In the alternative, if a license applicant has an application for a sales tax permit pending before the state of Oklahoma, but one has not yet been issued, then an applicant, as a condition precedent to the issue of a license, shall submit proof satisfactory to the Director of Finance that a sales tax permit has been requested; and thereafter, the licensee shall, within thirty (30) days, submit proof that a valid sales tax permit has been issued.
