@@ -1,0 +1,3 @@
+# A. Purpose and intent.
+
+As the name implies, overlay districts "over-lay" applicable base zoning district classifications to alter some or all of the base zoning district regulations that apply to particular sites. Overlay zoning districts work to modify or supplement the regulations imposed by base zoning district when necessary to address special situations or accomplish specific city goals. Overlay zoning is intended to be used when the base zoning district applied to an area remains generally appropriate, but when an additional, modified or eliminated requirement could help implement the City's planning goals or address an area-specific planning, design or land use regulation issue.
