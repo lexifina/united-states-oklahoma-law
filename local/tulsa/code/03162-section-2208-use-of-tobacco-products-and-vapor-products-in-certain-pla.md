@@ -1,0 +1,3 @@
+# Section 2208. Use of tobacco products and vapor products in certain places prohibited.
+
+It is the intent of the City of Tulsa, in enacting this section, to provide for the public health, safety, and welfare by discouraging the inherently dangerous behavior of tobacco product and vapor product use around non-users, especially children; by protecting the public from exposure to secondhand smoke where people work, play, and learn; by reducing the potential for children to wrongly associate tobacco product and vapor product use with a healthy lifestyle; and by affirming and promoting a healthy environment in the City.
