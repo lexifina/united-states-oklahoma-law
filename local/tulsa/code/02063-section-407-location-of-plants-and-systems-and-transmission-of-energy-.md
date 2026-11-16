@@ -1,0 +1,3 @@
+# Section 407. Location of plants and systems and transmission of energy and related services.
+
+In performing the terms and provisions of this Ordinance, franchise and contract, Grantee is granted the continuing right, privilege and option to manufacture, control and store electric energy within the corporate limits of Grantor, and/or to transmit such electric energy over transmission lines from other plants and wholesale suppliers and to distribute same from some central location or locations at proper voltage; together with the right to transmit electric energy from any source to, from and through the City of Tulsa to other localities. Grantee is also given the continuing right to use its Plants and Systems to
