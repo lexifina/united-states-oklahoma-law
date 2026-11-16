@@ -1,0 +1,5 @@
+# Section 904. Permit and inspection fee.
+
+An inspection fee of Twenty-Five Dollars ($25.00) shall be paid to the Director of the Tulsa City-County Health Department upon the issuance of each permit to build, repair or install a septic tank system. Upon the payment of the inspection fee, it shall be the duty of the Director to inspect the plans of the proposed construction, the location and actual construction. Upon the completion of the work, the Director shall approve the septic tank system before any connection or use of the system is made. Any reinspection of a septic tank system shall be made only at an additional fee of Twenty-Five Dollars ($25.00) for each reinspection.
+
+All permit and inspection fees herein enumerated shall be paid to the Director of the Tulsa City-County Health Department and shall be charged to the licensed septic tank system installer on a monthly basis; and they shall be billed by the Tulsa City-County Health Department on the first of each month for all permit and inspection fees assessed during
