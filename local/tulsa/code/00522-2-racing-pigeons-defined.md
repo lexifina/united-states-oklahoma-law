@@ -1,0 +1,3 @@
+# 2. Racing pigeons defined.
+
+A racing pigeon (also, commonly known as Racing Homer, Homing Pigeon or Carrier Pigeon) means a pigeon which, through selective past breeding, has developed the distinctive physical and mental characteristics as to enable it to return to its home after having been released a considerable distance therefrom, and which is accepted as such by the American racing pigeon Union, Inc., or the International Federation of American Homing Pigeon Fanciers, Inc. Racing pigeons shall be banded and registered with one of the national pigeon associations/registries identified above.
