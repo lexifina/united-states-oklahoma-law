@@ -1,0 +1,3 @@
+# 105.1 Modifications.
+
+Whenever there are practical difficulties involved in carrying out the provisions of this Code, the code official shall have the authority to grant modifications for individual cases upon application of the owner or owner's authorized agent, provided the code official shall first find that special individual reason makes the strict letter of this Code impractical, the modification is in compliance with the intent and purpose of this Code and that such modification does not lessen health, life and fire safety requirements. The details of action granting modifications shall be recorded and entered in the department files.
