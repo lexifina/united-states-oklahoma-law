@@ -1,0 +1,16 @@
+# ARTICLE 100. DEFINITIONS - Amendatory.
+
+Article 100 of the National Electrical Code, 2020 Edition (NFPA 70-2020) is adopted as published, provided that the following definitions in Article 100 are added to read as follows:
+
+**Bracketing - Added.** The installation of open wires, supported by metal or wood brackets, along or across the exterior of buildings.
+
+**Nationally Recognized Testing Laboratory - Added.** A testing facility given this designation from the United States Occupational Safety and Health Administration (OSHA) that provides product safety testing and certification services to manufacturers.
+
+**110.12 (B) Integrity of Electrical Equipment and Connections - Amendatory.** Internal parts of electrical equipment, including busbars, wiring terminals, insulators, and other surfaces, shall not be damaged or contaminated by foreign materials such as paint, plaster, cleaners, abrasives, or corrosive residues. There shall be no damaged parts that may adversely affect safe operation or mechanical strength of the equipment such as parts that are broken; bent; cut; or deteriorated by corrosion, chemical action or overheating. Damaged materials, equipment, appliances, and devices shall not be reused unless such elements have been reconditioned, tested, and placed in good and proper working condition and approved by a nationally recognized testing laboratory, or by the manufacturer of the equipment. Electrical equipment damaged by natural or man-made events shall be reused only as recommended by the manufacturer of such equipment.
+
+**210.08 (F) Outdoor Outlets.** All outdoor outlets for dwellings, other than those covered in 210.8 (A) (3), Exception to (3), and for mini-split-type heating/ventilating/air-conditioning (HVAC) equipment and other HVAC units employing power conversion equipment as a means to control compressor speed, that are supplied by single-phase branch circuits rated 150 volts ot ground or less, 50 amperes or less, shall have ground-fault circuit-interrupter protection for personnel. Informational Note: Power conversion equipment is the term used to describe the components used in HVAC equipment that is commonly referred to as a variable speed drive. The use of power conversion equipment to control compressor speed differs from multistage compressor speed control. Exception: Ground-fault circuit-interrupter protection shall not be required on lighting outlets other than those covered in 210.8 (C).
+
+**210.12 Arc-Fault Circuit Interrupter Protection - Added.** Arc-Fault Circuit Interrupter Protection shall be required for existing electrical systems that do not have AFCI protection when any new circuit or receptacle is added to the existing system.
+
+**210.19 (A)(4) Other Loads - Amendatory.** Branch-circuit conductors that supply loads other than those specified in 210.2 and other than cooking appliances as covered in 210.19 (A)(3) shall have an ampacity sufficient for the loads served and shall not be smaller than 14 AWG. 20 ampere general-purpose branch circuits for dwellings shall supply a maximum
+of 10 outlets, 15 ampere general-purpose branch circuits for dwellings shall supply a maximum of 8 outlets. 20 ampere general-purpose branch circuits for other than dwellings shall supply a maximum of 8 outlets.
