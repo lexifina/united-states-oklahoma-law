@@ -1,0 +1,3 @@
+# b. Encroachments in all special flood hazard areas including fill, new construction, substantial improvements, and other development are prohibited unless the encroachments will not result in any increase of flood levels for the regulatory flood or any flood of more frequent occurrence.
+
+c. Encroachments in the floodways including fill, new construction, substantial improvements and other development are prohibited unless the encroachments will not result in any increase of flood levels for the regulatory flood or any flood of more frequent occurrence, and certification demonstrating that the encroachments will not result in such increase in flood levels is provided by a professional registered engineer or architect.
