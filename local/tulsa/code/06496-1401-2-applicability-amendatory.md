@@ -1,0 +1,3 @@
+# 1401.2 Applicability - Amendatory.
+
+Existing buildings or existing structures, for which the initial building permit was issued prior to January 1, 1994, in which there is work involving additions, alterations or changes of occupancy shall be made to conform to the requirements of this chapter or the provisions of Chapters 5 through 13. The provisions of Sections 1401.2.1 through 1401.2.5 of this code shall apply to existing occupancies that will continue to be, or are proposed to be, in Groups A, B, E, F, I-2, M, R and S. For the purposes of this Chapter 14, all references to Group S-1 shall apply to Group U. These provisions shall not apply to buildings with occupancies in Group H or Group I-1, I-3, or I-4.
