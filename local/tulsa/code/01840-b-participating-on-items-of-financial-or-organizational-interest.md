@@ -1,0 +1,3 @@
+# B. Participating on Items of Financial or Organizational Interest.
+
+Except as otherwise permitted under applicable law, City Officials shall not participate in any City business in which they have a related Financial or Organizational Interest. Such City Official shall not discuss the matter with any City Official who is participating in the action other than to state his or her disqualification. A donation to the City will not conflict with a Financial or Organizational Interest unless the donation requires more than nominal consideration from the City or is intended to influence City policy or operations for the benefit of the donor.
