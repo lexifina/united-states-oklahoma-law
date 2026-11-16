@@ -1,0 +1,5 @@
+# B. East-west streets.
+
+The dividing line between the northern and southern portions of the City shall be along Admiral Boulevard running east from the western limits of the City to its intersection with the St. Louis and San Francisco Railroad; then in an easterly direction along that railroad to the intersection with Admiral Boulevard; and then east along Admiral Boulevard to the eastern limits of the City. The blocks north and south of such dividing line, starting with the dividing line as zero, shall be numbered as follows:
+
+Each of the basic streets north of the dividing line, whether designated by name or number, shall be numbered successively by hundreds and the number designated shall determine the succeeding block number, such as Cameron Street, 300 Block, and Davenport Street, 400 Block, and such numbers shall be designated as numbers "North"; and each basic street south of the dividing line shall be numbered successively by hundreds and the numbers, likewise, shall determine the succeeding block numbers, and such numbers shall be designated as numbers "South."
