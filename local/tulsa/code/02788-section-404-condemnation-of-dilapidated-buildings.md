@@ -1,0 +1,5 @@
+# Section 404. Condemnation of dilapidated buildings.
+
+**A.** A dilapidated building within the municipal limits of the City of Tulsa, Oklahoma may be torn down and/or removed in accordance with the following procedures:
+
+1. At least ten (10) business days' notice shall be given to the owner of the property before a hearing shall be held by the City to determine if the property is dilapidated and has become detrimental to the health, safety or welfare of the general public and the community, or if the property creates a fire hazard which is dangerous to other property. A copy of the notice shall be posted on the property to be affected. In addition, a copy of the notice shall be sent by mail to the property owner at the address shown by the current year's tax rolls in the office of the County Treasurer. Written notice shall also be mailed to any mortgage holder as shown by the records in the office of the County Clerk to the last-known address of the mortgage holder. At the time of mailing of notice to any property owner or
