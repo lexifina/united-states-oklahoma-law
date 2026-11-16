@@ -1,0 +1,7 @@
+# Section 303. Director of finance to collect tax, issue receipt and provide prorated refund.
+
+A. Any state licensee originally entering any occupation listed herein shall pay the tax therefor at the office of the Director of Finance on or before the date of entering into the occupation. The licensee shall provide a copy of a current state license before the payment of an occupation tax will be accepted. Thereafter, the licensee shall pay the tax annually on or before June 30. The tax due shall be prorated on a monthly basis, but in no event shall the tax due be less than the full month’s amount.
+
+B. Any state licensee carrying on such occupation in more than one (1) location within the incorporated limits of the City of Tulsa shall be subject to a tax for each location, provided, that no additional tax shall be levied upon a licensee for moving the location from one place to another within the incorporated limits of the City of Tulsa.
+
+C. Upon payment of the occupation tax, the Director of Finance shall issue a receipt to the state licensee. The receipt shall be posted in a conspicuous place on the premises where the occupation is conducted. The Director of Finance shall keep the name of the licensee and the occupational business address in the permanent files for at least three (3) years. Thereafter, upon resolution by the governing body of the City of Tulsa, the records may be destroyed.
