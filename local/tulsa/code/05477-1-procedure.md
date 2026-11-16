@@ -1,0 +1,3 @@
+# 1. Procedure.
+
+**a.** An appeal from any action, decision, ruling, judgment, or order of the board of adjustment may be taken by any person or persons who were entitled, pursuant to any provision of this zoning code, to mailed notice of the public hearing before the board of adjustment, by any person or persons whose property interests are directly affected by such action decision, ruling, judgment or order of the board of adjustment, or by the city council to the District Court of Tulsa County by filing with the city clerk and with the clerk of the board of adjustment within ten (10) days of the date of such action, a notice of appeal that specifies the grounds for the appeal. No bond or deposit for costs is required for such an appeal.
