@@ -1,0 +1,4 @@
+# 112.4 Failure to Comply-Amendatory.
+
+It shall be unlawful and a misdemeanor offense for any person, firm, corporation, or limited liability company to continue any work after having been served with a stop work order, except such work as that person is directed to perform to remove a violation or unsafe condition. Any person, firm, corporation, or limited liability company convicted of a violation of this section shall be guilty of a misdemeanor offense and shall be punished by a fine of not more than One Thousand Two Hundred Dollars ($1,200.00), excluding costs, fees, and assessments, or
+by imprisonment for a period not exceeding six (6) months, or by both such fine and imprisonment. Each day, or portion thereof, during which a violation is committed, continued, or permitted shall be deemed a separate offense.
