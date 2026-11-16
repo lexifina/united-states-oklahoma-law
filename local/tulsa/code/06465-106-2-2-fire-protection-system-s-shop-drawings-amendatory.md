@@ -1,0 +1,3 @@
+# 106.2.2 Fire Protection System(s) Shop Drawings - Amendatory.
+
+Shop drawings for fire protection systems shall be submitted to indicate conformance with this code and construction documents. An application for a permit shall be submitted prior to the start of system installation. Any applicant for a permit that begins construction activities prior to an approved permit being issued shall be proceeding at their own risk. Regardless, a permit shall be issued before a rough-in inspection may be requested for the system(s) and prior to the system(s) being concealed. Shop drawings shall contain all information required by the installation standards referenced in Chapter 9 of the International Building Code.
