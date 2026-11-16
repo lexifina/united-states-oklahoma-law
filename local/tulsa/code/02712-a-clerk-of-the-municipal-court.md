@@ -1,0 +1,3 @@
+# A. Clerk of the Municipal Court.
+
+The Court Administrator shall be the Clerk of the Municipal Court and shall perform or cause to be performed the duties of Clerk of Municipal Court or Court Clerk assigned by the statutes of the state of Oklahoma or the Revised Ordinances of the City of Tulsa, including but not limited to the keeping and preserving of the records of all proceedings heard in the court, the keeping of a docket, the collection, receiving and delivering to the Director of Finance all fines, costs, bond forfeitures and other monies properly receivable by the Court Clerk and accounting for same to the City governing body.
