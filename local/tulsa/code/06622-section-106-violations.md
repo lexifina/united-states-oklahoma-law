@@ -1,0 +1,13 @@
+# Section 106. Violations.
+
+**106.1 Unlawful acts.** It shall be unlawful for a person, firm or corporation to be in conflict with or in violation of any of the provisions of this Code.
+
+**106.2 Notice of violation.** The Code official shall serve a notice of violation or order in accordance with Section 107.
+
+**106.3 Prosecution of violation.** Any person failing to comply with a notice of violation or order served in accordance with Section 107 shall be deemed guilty of a misdemeanor or civil infraction as determined by the local municipality, and the violation shall be deemed a strict liability offense. If the notice of violation is not complied with, the Code official shall institute the appropriate proceeding at law or in equity to restrain, correct or abate such violation, or to require the removal or termination of the unlawful occupancy of the structure in violation of the provisions of this Code or of the order or direction made pursuant thereto. Any action taken by the authority having jurisdiction on such premises shall be charged against the real estate upon which the structure is located and shall be a lien upon such real estate.
+
+**106.4 Violation penalties.** Any person who shall violate a provision of this Code, or fail to comply therewith, or with any of the requirements thereof, shall be prosecuted within the limits provided by state or local laws. Each day that a violation continues after due notice has been served shall be deemed a separate offense.
+
+**106.5 Abatement of violation.** The imposition of the penalties herein prescribed shall not preclude the legal officer of the jurisdiction from instituting appropriate action to restrain, correct or abate a violation, or to prevent illegal occupancy of a building, structure or premises, or to stop an illegal act, conduct, business or utilization of the building, structure or premises.
+
+**106.6 Property Manager.** During any abatement process pursuant to this Code, the City may require the owner of the property subject to the abatement, to provide a local contact person (not a corporation, partnership, or limited liability company) who is a resident of the City or County of Tulsa, or is a resident of a county abutting Tulsa County, to be contacted by the City regarding violations of this Code, or in the case of emergencies, and to respond to communications concerning the property subject to the abatement process. No subsequent action taken by the City shall be rendered ineffective due to the failure of the property owner to provide this information. No additional charge shall be assessed by the City due
