@@ -1,0 +1,9 @@
+# Section 718. Right of review and exceptions.
+
+argument, offer testimony or cross examine witnesses in support of the complaint, or take any combination of such actions. In all proceedings before the Review Board, with respect to any alleged violation of the Code, the burden of proof shall be upon the Director.
+
+C. The Review Board shall make such final determination as it shall deem appropriate under the circumstances and it shall request the Director of Health to issue a final order in accordance with its findings. The Director shall notify the respondent thereof in writing by certified mail.
+
+D. The Review Board may appoint such hearing officers, review panels or technical advisers as it deems necessary to assist it in the hearings herein authorized; provided, however, that if a hearing officer or review panel is appointed to take testimony and evidence, a written transcript of the record shall be made and the hearing officer or review panel shall make written findings of fact, conclusions of law and recommended action to the Review Board. The review panel shall be confined to the factual record made at the hearing. The Review Board shall reverse or remand the order of the Director only if it finds that the order is not supported by reliable probative and substantial evidence in the whole record or that the order is legally incorrect. The final determination of the Board shall be in writing and shall contain findings of fact and conclusions of law.
+
+E. Either party may appeal an adverse ruling by the Review Board to the City Council of the City of Tulsa by filing a written notice of appeal with the City Clerk within forty-eight (48) hours. Such appeal shall be heard by the City Council at the next available meeting following the filing of such appeal. Any appeal heard by the City Council shall be confined to the factual record made at the hearing of the Review Board or hearing officer.
