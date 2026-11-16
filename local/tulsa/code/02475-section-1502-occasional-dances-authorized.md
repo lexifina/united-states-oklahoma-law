@@ -1,0 +1,5 @@
+# Section 1502. Occasional dances authorized.
+
+Notwithstanding the provisions of Section 1501, any person, firm, corporation, association, partnership or joint venture not licensed under this chapter which desires to sponsor a dance to which minors are admitted, may make application in writing to the Mayor, setting forth the pertinent details including the time, place and manner of operation of the proposed dance. If, in the opinion of the Mayor, the public peace, health and welfare will not be endangered, he may issue his written permission to hold such dance, which permission shall contain such terms and conditions as are, in the opinion of the Mayor, necessary for the protection of the public peace, health and welfare; and such person, firm, corporation, association, partnership or joint venture shall not be subject to the terms and conditions of this chapter. No such person, firm, corporation, association, partnership or joint venture shall receive more than three (3) such permissions during any calendar year.
+
+---
