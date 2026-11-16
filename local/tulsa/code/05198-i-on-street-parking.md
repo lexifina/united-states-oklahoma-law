@@ -1,0 +1,3 @@
+# I. On-street parking.
+
+Nonresidential uses may count on-street parking spaces on public street rights-of-way abutting the subject property towards satisfying off-street motor vehicle parking requirements. One on-street parking space credit may be taken for each twenty (20) linear feet of abutting right-of-way where on-street parking is allowed. Only space on the same side of the street as the subject use may be counted, except that the opposite side of the street may be counted if the property on that side of the street does not have the potential for future development. In calculating credit for on-street parking, all fractional spaces are rounded down.
