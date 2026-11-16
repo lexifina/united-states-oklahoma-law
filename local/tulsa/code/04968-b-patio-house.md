@@ -1,0 +1,3 @@
+# B. Patio house.
+
+A patio house is a principal residential building occupied by one dwelling unit and that is located on a single lot that is not occupied by other principal residential buildings. Patio houses are not attached to and do not abut other dwelling units. The building is shifted to one side of the lot so that there is a more usable side yard on one side of the house and very little or no private yard on the other side. Patio houses are subject to the same lot and building regulations that apply to detached houses except as modified by the supplemental patio house regulations of Section 40.290.
