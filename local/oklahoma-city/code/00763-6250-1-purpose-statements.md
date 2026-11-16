@@ -1,0 +1,9 @@
+# 6250.1. Purpose Statements.
+
+A. **TP Technology Park District.** The TP District is intended to provide locations for office, research, and limited technology and industrial uses that do not have adverse impacts on surrounding properties or the environment, and are typically located in a campus or industrial park setting.
+
+B. **I-1 Light Industrial District.** The I-1 District is intended to accommodate low impact industrial development and supporting commercial or public uses, in areas where little or no nuisance effects are generated. These industrial uses may require good accessibility to air, rail or street transportation routes, but the size and volume of the raw materials and finished products should not be as great as that produced by uses in the moderate and heavy industrial districts. No manufacturing, assembly, repair, work activity or storage, other than outside sales and display as permitted by this chapter, shall take place outside the confines of an enclosed building.
+
+C. **I-2 Moderate Industrial District.** The I-2 District is intended primarily for the conduct of light manufacturing, assembly and fabrication, and for warehousing, wholesale and service uses, which may generate relatively low levels of noise, odor, smoke, dust or intense light. Industrial uses permitted may require good accessibility to air, rail or street transportation routes, but do not depend heavily on frequent personal visits of customers or clients. Provision is also made for outdoor operation and storage.
+
+D. **I-3 Heavy Industrial District.** The I-3 District is intended to provide locations for those industrial uses that may generate relatively high levels of noise, vibrations, smoke, dust, odor or light. These industrial uses are incompatible with residential uses. For this reason it is desirable that they be located downwind, and as far away as possible, from residential and most commercial uses.
