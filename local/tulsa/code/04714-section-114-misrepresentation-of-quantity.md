@@ -1,0 +1,3 @@
+# Section 114. Misrepresentation of quantity.
+
+No person shall sell, offer or expose for sale less than the quantity he represents, nor take any more than the quantity he represents when, as buyer, he furnished the weight or measure by means of which the quantity is determined.
