@@ -1,0 +1,27 @@
+# PART VIII—ELECTRICAL
+
+**E3402.2 Penetrations of fire-resistance-rated assemblies - Amendatory.** Electrical installations in hollow spaces, vertical shafts and ventilation or air-handling ducts shall be made so that the possible spread of fire or products of combustion will not be substantially increased. Electrical penetrations through fire-resistance-rated walls, partitions, floors or ceilings shall be protected by approved methods to maintain the fire-resistance rating of the element penetrated. Penetrations of fire-resistance-rated walls shall be limited as specified in Section R302.4 (300.21).
+**E3403.3 Listing and labeling - Amendatory.** Electrical materials, components, devices, fixtures and equipment shall be listed for the application, in accordance with NFPA 70, shall bear the label of an approved agency and shall be installed, and used, or both, in accordance with the manufacturer's installation instructions. [110.3(B)]
+
+**E3404.7 Integrity of electrical equipment - Amendatory.** Internal parts of electrical equipment, including busbars, wiring terminals, insulators and other surfaces, shall not be damaged or contaminated by foreign materials such as paint, plaster, cleaners or abrasives, and corrosive residues. There shall not be any damaged parts that might adversely affect safe operation or mechanical strength of the equipment such as parts that are broken; bent; cut; deteriorated by corrosion, chemical action, or overheating. Foreign debris shall be removed from equipment. Damaged materials, equipment, appliances, and devices shall not be reused unless such elements have been reconditioned, tested, and placed in good and proper working condition and approved by a Nationally Recognized Testing Laboratory (NRTL), or by the manufacturer of the equipment. Electrical equipment damaged by natural or manmade events shall be reused only as recommended by the manufacturer of such equipment. [110.12(B)]
+
+**E3501.1 Scope - Amendatory. Definition added.**
+
+**UNFINISHED ROOM.** A room with either the floor decking and/or heating/air conditioning not installed.
+
+**E3604.3 Point of Attachment - Amendatory.** The point of the overhead service entrance and attachment to the electric utility company's service wires on a building shall be a minimum of ten (10) feet above finished grade.
+
+**Exception:** For existing structures with new overhead services, the point of attachment shall be nine (9) feet above the ground; and clearances shall be provided as required by the National Electrical Code.
+
+**E3604.5 Service masts as supports - Amendatory.** Where a service mast is used for the support of service-drop conductors, it shall be of adequate strength or be supported by braces or guys to withstand the strain imposed by the service drop. Where raceway-type service masts are used, all equipment shall be approved. Only power service drop conductors shall be permitted to be attached to a service mast. The minimum size of rigid metal conduit (RMC) shall be two (2) inches for services up to and including two hundred (200) amperes, and two and one-half (2½) inches for services over two hundred (200) amperes.
+
+**E3604.7 Compliance with Utility Company Regulations - Added.** All electric metering equipment, the ownership and responsibility for which rests with the electric utility company furnishing electricity to such meter, shall be placed, wired, installed and equipped in accordance with the rules and regulations of such electric utility company.
+
+**E3702.3 Fifteen-and 20-ampere branch circuits - Amendatory.** A 15- or 20-ampere branch circuit shall be permitted to supply lighting units, or other utilization equipment, or a combination of both. The rating of any one cord-and-plug connected utilization equipment not fastened in place shall not exceed 80 percent of the branch-circuit ampere rating. The total rating of utilization equipment fastened in place, other than luminaries, shall not exceed 50 percent of the branch-circuit ampere rating where lighting units, cord-and-plug connected utilization equipment is not
+fastened in place, or both, are also supplied. 20-Ampere general-purpose branch circuits shall supply a maximum of 10 outlets. 15-Ampere general-purpose branch circuits shall supply a maximum of 8 outlets. [210.23(A)(1) and (2)]
+
+**E3901.1.1 Unfinished Rooms - Added.** Unfinished rooms located within new dwellings are not required to comply with this code as to the number and placement of receptacles and luminaries.
+
+**E4003.12.1 Luminaires in Dwelling Unit Dressing Rooms - Added.** The dressing room is a room designed for the purpose of storage of clothing, which permits incandescent luminaires with open or partially enclosed lamps and pendant luminaires or lampholders when the dressing room shall have a distance of fifty-four (54) inches or greater from the sides and back of the closet walls, respectively, and continuing vertically to the closet ceiling parallel to the walls at a horizontal distance of the same. The dressing room may have incandescent luminaires with open or partially enclosed lamps and pendant light fixtures where the distance to the combustibles in any configuration is thirty (30) inches or greater to the nearest edge of the luminaire.
+
+**E4206.4.1 Luminaires - Amendatory.** Luminaires shall not operate above the low-voltage contact limit as defined in E4202.1. [680.23(A)(4)].
