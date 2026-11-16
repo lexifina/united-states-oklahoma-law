@@ -1,0 +1,3 @@
+# Section 2. Enumerated powers not exclusive.
+
+The enumeration of particular powers by this amended Charter shall not be held or deemed to be exclusive. In addition to the powers enumerated herein, implied hereby, or appropriate to the exercise hereof, the City of Tulsa shall have, and may exercise, all powers which, under the Constitution and laws of Oklahoma, it would be competent for this amended Charter to enumerate, it being the object and purpose of this amended Charter to grant to and bestow upon the City of Tulsa full and complete power of self-government. All powers of the City of Tulsa, whether expressed or implied, shall be exercised as provided by this amended Charter, or if not provided herein, as provided by ordinance or resolution.
