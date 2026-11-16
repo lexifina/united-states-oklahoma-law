@@ -1,0 +1,3 @@
+# J. Use of Qualified Professionals, Plans Examiners and Inspectors.
+
+A Provider shall utilize one (1) or more Qualified Professionals, Plans Examiners, and Inspectors as is necessary for each Project. A Qualified Professional shall provide direct supervision of all plan reviews and inspections for a Project. The required certifications for a Qualified Professional, Plans Examiner and Inspector for each Project component for the purpose of Permitting Services shall be established by the Director and as set forth in the Manual. The Director may amend and modify the required certifications for Qualified Professionals, Plans Examiners and Inspectors.
