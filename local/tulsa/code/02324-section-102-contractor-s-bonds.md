@@ -1,0 +1,3 @@
+# Section 102. Contractor's bonds.
+
+Contractor's bonds required herein shall be executed by a corporate surety authorized to do business in the state of Oklahoma. They shall be in favor of the City of Tulsa, shall be in a sum not less than the amount of the contract; and they shall provide that the contractor shall pay all indebtedness incurred for labor or materials furnished in the construction of the public building or in the making of the public improvements and that any person to whom there is due any moneys for furnishing labor or materials upon the public building or improvement shall have a right of action upon the bond against the makers of the bond.
