@@ -1,0 +1,3 @@
+# 108.3 Building Permit Valuations - Amendatory.
+
+The applicant for a permit shall provide an estimated permit value at time of application. Permit valuations shall include total value of work, including materials and labor, for which the permit is being issued, such as electrical, gas, mechanical, plumbing equipment and permanent systems. If, in the opinion of the code official, the valuation is underestimated on the application, the permit shall be (1) denied, or (2) approved using an adjusted valuation substituted by the code official or (3) approved using a valuation submitted by the applicant based upon detailed estimates meeting the approval of the code official. Final building permit valuation shall be set by the code official.
