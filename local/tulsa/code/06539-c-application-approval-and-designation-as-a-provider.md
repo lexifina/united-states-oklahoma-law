@@ -1,0 +1,3 @@
+# C. Application Approval and Designation as a Provider.
+
+Upon receipt of a completed application from an Applicant and all required insurance certificates, any other information and supporting documentation required by the DS Department, and the non-refundable application and registration fee of Two Hundred Fifty Dollars ($250.00), the DS Department shall determine if the applicant meets the requirements to provide permitting services as a Provider, and shall either approve or deny the application. Upon approval, a Provider shall be issued an approval notice and Provider registration number by the DS Department, and such approval shall be valid for a twelve (12) month period, unless the Provider is later suspended or removed.
