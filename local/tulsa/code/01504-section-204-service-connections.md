@@ -1,0 +1,7 @@
+# Section 204. Service connections.
+
+3. **Transferring temporary service connections.** When a main is subsequently constructed in front of any premise served by a temporary service connection, the Director shall, after notifying the owner or tenant thereof, transfer the service connection to the new main without charge and, at the same time, shall eliminate the temporary service connection, and the owner shall arrange his house service pipes and connect same to the permanent service at his own expense.
+
+4. **Transferring service connections from master meter contracts.** Whenever a new main is laid in any street, owners of premises on such street or within one-half (½) block on side streets, who are being supplied with City water from a master meter contract, shall make application for a tap and, with a separate service connection, shall connect to the main in front of the premises at the applicant's own expense. Should the applicant fail to make application and payment for the service connection within thirty (30) days after written notice, the Director may notify the owner of the master meter to discontinue water service to any such premise. Should the owner of the master meter fail to discontinue water service to any such premise after thirty (30) days' notice in writing, the Director may discontinue water service to such master meter and cause the same to be disconnected from the City main.
+
+---
