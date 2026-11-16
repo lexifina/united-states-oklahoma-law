@@ -1,0 +1,3 @@
+# G. Application of Best Management Practices.
+
+Upon petition to and approval by the Director, Users may, in lieu of monitoring for one (1) or more Local Limits set forth in Subsection 1201.C, develop and implement a Best Management Practice policy. Once approved by the Director, a facility’s BMP becomes a fully enforceable local limit. After approval of a BMP, the Director shall issue the facility a Certificate of BMP Approval. Facilities failing to abide by an approved BMP will be subject to: the Local Limits set forth in Subsection 1201.C; enforcement actions set out in Sections 1209, 1210, and 1211; or obtaining a permit as set forth in Sections 1203 and 1204 of this chapter.
