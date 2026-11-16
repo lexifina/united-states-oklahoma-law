@@ -1,0 +1,12 @@
+# Section 307. Engineering standards.
+
+**A. Allocation of Space in the Rights-of-Way.** The Director shall have the power to establish limitations on the placement of new or additional facilities within specific congested segments of the rights-of-way if there is insufficient space to accommodate all of the requests of entities to occupy the rights-of-way. In making such decisions, the Director shall strive, to the extent possible, to accommodate all existing and potential users of the rights-of-way, but shall be guided primarily by considerations of the public interest, the public's needs for the particular utility service, the width and physical condition of the rights-of-way, the protection of existing utilities and improvements in the rights-of-way, and future City plans for public improvements and development projects which have been determined to be in the public's interest.
+
+**B. Location Criteria.**
+
+1. **Corridors.** The Director shall assign specific corridors within the rights-of-way, or any particular segment thereof as may be necessary, for each type of facility that is
+now or as the Director concludes may in the future be located within the rights-of-way. The Director shall establish an ideal cross section identifying the lateral and vertical position of each class of potential user. All permits issued by the City involving the installation or replacement of facilities shall be reviewed as to the proper corridor for the facility.
+
+2. **Variance.** Any Grantee facility which is located in the rights-of-way in a position at variance with the corridors established by the Director shall move the facility at its own expense to its assigned position within the rights-of-way no later than at the time of the next reconstruction of the facility or roadway reconstruction which requires utility relocation by the City of the area where the facility is located. This requirement may be waived by the Director for good cause shown, upon a written request giving due consideration of such factors as the remaining economic life of the facilities, public safety, customer service needs or hardship to the Grantee.
+
+3. **Interference.** Grantee shall not place any fixtures or equipment where the same will interfere with any existing utility or improvement. Grantee shall locate its facilities in such a manner as not to interfere unnecessarily with the usual traffic patterns (vehicular or pedestrian) or with the rights or reasonable convenience of owners of property that abut any rights-of-way.
