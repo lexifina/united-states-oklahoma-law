@@ -1,0 +1,5 @@
+# A. Hobbyist Exemption Permit.
+
+The Director of Finance shall maintain a register of qualified Hobbyist Exemption Permit holders. Application shall be submitted in writing to the Director of Finance, who shall notify the applicant of the acceptance or denial within thirty (30) days of the application date. If the exemption permit is denied, the applicant shall be notified of the reason for the denial. A fee recommended by the Animal Welfare Commission, subject to the discretion and approval of the City Council will be charged for the first animal with an additional fee for each subsequent animal.
+
+The holder of a Hobbyist Exemption Permit will be permitted to own and keep, at a single-family dwelling, a number of dogs and cats that would otherwise constitute an offense under paragraph 101.A.15. of this chapter; provided, that a permit holder other than an Owner of hunting dogs shall allow outside the residence at any one time no more than the number of cats and dogs permitted by paragraph 101.A.15. A holder of a Hobbyist Exemption Permit shall not be required to comply with paragraph 101.A.18. of this chapter.
