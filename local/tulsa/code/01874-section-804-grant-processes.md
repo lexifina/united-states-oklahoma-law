@@ -1,0 +1,4 @@
+# Section 804. Grant processes.
+
+**A.** City of Tulsa Departments. If the Development Committee identifies needs that are to be managed by City departments, these projects will not be subject to the proposal review. However, City departments should submit project information including budget
+information, program description and project goals and measurable outcomes. HUD funds may not be used to replace local general government funds on City projects or services, unless, the City department can document that the services to be provided represent an increase in services beyond the services provided with government funds in the previous year. If a non-profit agency located in the City of Tulsa can provide or perform services which could be performed by a City department, the City's RFP process must be followed to allow non-profit agencies to be considered for the services needed.
