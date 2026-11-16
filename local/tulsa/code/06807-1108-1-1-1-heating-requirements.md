@@ -1,0 +1,3 @@
+# 1108.1.1.1 Heating requirements.
+
+Every residential rental dwelling unit or building where such systems are installed shall have heating capable of safely maintaining a room temperature of sixty-five degrees (65°) Fahrenheit, heating all habitable rooms, bathrooms, flushing toilet rooms, be maintained in a safe working condition, and shall be capable of performing the intended function. Required heating shall be provided by permanently installed heating facilities. Cooking devices and portable space heaters shall not be used to satisfy this requirement or supplement permanent heating facilities in order to meet this standard.
