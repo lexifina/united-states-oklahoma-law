@@ -1,0 +1,17 @@
+# ARTICLE VII POWERS AND DUTIES OF THE TRUSTEES
+
+administer any of the systems and facilities designated pursuant to Article III hereof as the Trustees shall determine necessary for the benefit and development of the Beneficiary.
+
+2. To employ architectural and engineering firms or consultants as the Trustees deem necessary to prepare such preliminary or detailed studies, plans, specifications, cost estimates and feasibility reports as are required in the opinion of the Trustees. The cost of such engineers, architects and consultants shall be paid out of the proceeds of the sale of bonds or from such other funds as may be available therefor.
+
+3. To enter into contracts for the sale of bonds, notes or other evidences of indebtedness or obligations of the Trust for the purpose of acquiring or construction works, systems and facilities authorized to be acquired or constructed pursuant to the terms of this Trust Indenture and for that purpose may:
+
+(a) Employ a financial advisor, or committee of advisors, to advise and assist the Trustees in the marketing of such bonds, notes or other evidences of indebtedness or obligations, and to present financial plans for the financing of the acquisition or construction of each project, and to recommend to, or consult with, the Trustees concerning the terms and provisions of bond indentures and bond issues, and may pay appropriate compensation for such work and services performed in the furtherance of the project;
+
+(b) Sell all bonds, notes or other evidences of indebtedness or obligations of the Trust in installments or series and on such terms and conditions and in such manner as the Trustees shall deem to be in the best interest of the Trust Estate subject to the provisions of Title 60, Oklahoma Statutes, Section 176, et seq., as amended; and
+
+(c) Appoint and compensate attorneys, paying agencies and corporate trustees in connection with the issuance of any such bonds, notes, evidences of indebtedness or other obligations of the Trust.
+
+4. To purchase, lease, or otherwise acquire property, real, personal or mixed; to enter into and execute contracts, leases, and operating agreements.
+
+5. To make and change investments, to convert real into personal property, and vice versa, to lease, improve, exchange or sell, at public or private sale, upon such terms as they deem proper, and to resell, at any time and as often as they deem advisable, any or all the property in the Trust, to refund outstanding bonded indebtedness and to execute therefor bonds, notes, or other evidences of indebtedness, or obligations, and to secure the same by mortgage, lien, pledge or otherwise; to purchase property from any person, firm, corporation or public Trust, and lease or sublease land and other property to and from the Beneficiary or others and construct, improve, repair, extend, remodel and equip buildings, improvements and other facilities thereon and to operate or lease or rent the same to individuals, partnerships, associations, corporations and others, including the United States of America or the State of Oklahoma and agencies or authorities of the United States of America, or the State of Oklahoma, or of any municipality thereof, and also including all municipal or other political subdivisions of the State of Oklahoma as well as the Beneficiary hereof, and to do all things to accomplish the purposes set out in Article III of this Trust Indenture, and procure funds necessary for such purpose by the sale of bonds or other evidence of indebtedness by mortgages, liens,
