@@ -1,0 +1,3 @@
+# 314.2.1 Condensate disposal.
+
+Condensate from all cooling coils and evaporators shall be conveyed from the drain pain outlet to an approved place of disposal. Such piping shall maintain a horizontal slope in the direction of discharge of not less than one-eighth unit vertical in 12 units horizontal (1-percent slope). Condensate drains shall be allowed to terminate to an approved pit or French drain consisting of a minimum of 24 inches by 24 inches by 24 inches (610 mm by 610 mm by 610 mm), or equivalent; of 1 inch (25 mm) washed rock. Such pits or French drains shall be located 30 inches (762 mm) minimum from outer edge of foundation to nearest edge of pit or French drain. Condensate shall not discharge into a street, alley or other areas so as to cause a nuisance.
