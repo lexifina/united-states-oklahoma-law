@@ -1,0 +1,3 @@
+# A. Paid in full before interment.
+
+Persons desiring to acquire lots in cemeteries or to have interments made upon lots already owned shall obtain from the City Clerk the correct description and cost of such lot or grave, and shall pay the entire amount of the cost of such lot or grave into the Office of the Director of Finance. It shall be the duty of the Director of Finance to issue receipts in triplicate for such payment. The original receipt shall be delivered to the purchaser of the lot, the duplicate of the receipt shall be given to the City Clerk, and the triplicate of the receipt shall be retained by the Director of Finance. No lot or parcel of lot or any interest therein shall be sold to any
