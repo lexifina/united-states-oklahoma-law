@@ -1,0 +1,3 @@
+# Section 104. Maintenance of City standards of weights and measures.
+
+Weights and measures, in conformity with the standards of the National Bureau of Standards, as have been obtained by the City for use as City standards, shall, when the same have been examined and approved by the inspector, be the official standards of weights and measures. The inspector may seek the inspection and approval of the Director of the Department of Agriculture of the state of Oklahoma, in the event he questions the accuracy of the standards obtained by the City. The City standards of weights and measures shall be kept in a safe and suitable place designated by the Inspector. The City
