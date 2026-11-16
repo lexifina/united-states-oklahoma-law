@@ -1,0 +1,3 @@
+# 3. Review to determine applicability - new sources. Upon submittal of a written request, a One Hundred Dollar ($ 100.00) determination fee and any relevant
+
+information needed to make a permit determination, the Tulsa City-County Health Department will make a determination of whether or not a permit is required. If a determination is made that a permit is required, the One Hundred Dollar ($100.00) fee will be credited against the construction and operation permit fees. If it is determined that a permit is not required, the One Hundred Dollar ($100.00) fee will be retained by the Tulsa City-County Health Department to cover the cost of making the determination.
