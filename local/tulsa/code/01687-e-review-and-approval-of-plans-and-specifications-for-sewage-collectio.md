@@ -1,0 +1,3 @@
+# E. Review and approval of plans and specifications for sewage collection systems.
+
+Prior to construction, plans and specifications for sewage collection systems shall be reviewed, approved and signed by a professional engineer licensed by the State of Oklahoma and designated by the Director as being the responsible professional engineer in charge of connections to the sewage collection systems for the municipality. All approved plans and specifications shall be signed by the designated professional engineer indicating approval to proceed with construction in accordance with the approved plans and specifications. No sewage collection system construction shall proceed until plans and specifications have been reviewed and approved in this manner.
