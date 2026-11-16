@@ -1,0 +1,3 @@
+# Section 200. Agricultural animals—Cattle, goats, sheep, hogs, horses, poultry and rabbits.
+
+It shall be unlawful and an offense for any person to keep, maintain or permit any cattle, goats, sheep, hogs, horses, poultry, rabbits or any miniature or dwarf variety of agricultural animal upon any property or premises within the corporate limits of the City of Tulsa, except under the supervision of the City of Tulsa’s Animal Welfare or as otherwise provided by law. The keeping of agricultural animals, including miniature or dwarf varieties, in violation of the terms of this section is hereby declared to be a nuisance against the public health of the City of Tulsa and such nuisance shall be subject to abatement as provided by law.
