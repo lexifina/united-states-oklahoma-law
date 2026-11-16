@@ -1,0 +1,3 @@
+# Section 2. Salaries.
+
+During the first term of office under this amended Charter, each member of the Council shall receive a salary of twelve thousand dollars ($12,000.00) per year payable as employees of the city are paid; thereafter, the salary to be received by each member of the Council and the Chairman may be changed by a majority vote of the entire membership of the Council; provided, no change in salary shall become effective prior to the commencement of the term of office next succeeding the term in which the change is made and then only in the event such change was approved prior to the general election for the next succeeding term. Councilors may be reimbursed for expenses incurred in the performance of their duties.
