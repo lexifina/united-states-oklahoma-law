@@ -1,0 +1,7 @@
+# Article III of the Trust Indenture entitled "Purposes of Trust" is hereby amended to include Paragraphs numbered 7 and 8 reading as follows:
+
+> "7. To rehabilitate, repair, reconstruct, remodel, improve, enlarge, alter, rebuild, operate, maintain, administer, equip, furnish and decorate the Tulsa Performing Arts Center and to place any real estate improvement or item of personal property upon the land described in Exhibit "A" and to assist in any of the foregoing.
+
+> 8. To provide financial assistance, direction and other assistance in connection with cultural, artistic, or entertainment events occurring or proposed to occur in the Tulsa Performing Arts Center, or in its immediate environs including contiguous public spaces and to carry on, sponsor, produce, finance, arrange, present, manage, and represent attractions of various kinds and nature as the Trustees may from time to time elect, including without limitation, dramatic, operatic and musical performances; panoramic (sic), intellectual and instructive entertainments; pantomimes, motion pictures, art exhibits, concerts, ballets, shows, exhibitions, songs, performances, plays, events, variety and other entertainment and amusement by and through theatrical or other devices; and to purchase, receive, or otherwise acquire and obtain exclusive and other interests in copyrights and other rights to any plays, music, songs, words, operas, comedies, dramatic and other compositions, art work, and other cultural or artistic items or things."
+
+---
