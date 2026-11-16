@@ -1,0 +1,3 @@
+# C. Terms.
+
+The terms of all four (4) members representing a commission or council listed in Subparagraph A. of this section shall be calculated as beginning on and from July 1, 2019, regardless of their date of appointment and confirmation, and such members shall serve one-year terms. The remaining members, each of whom are currently serving terms on the Human Rights Commission, shall continue serving the remainder of their appointed terms. Thereafter, the terms of such members shall be three (3) years commencing from July 1 of the year the prior term expired. All appointees, except those who create a vacancy pursuant to Paragraph B. of this section, shall hold their offices until their successors have been appointed and confirmed.
