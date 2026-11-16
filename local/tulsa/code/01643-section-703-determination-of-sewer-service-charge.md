@@ -1,0 +1,3 @@
+# Section 703. Determination of sewer service charge.
+
+The City of Tulsa finds that in most instances it is impractical to measure the volume of domestic sewage discharged into the sanitary sewer system for the purpose of billing under this chapter. Therefore, the volume of domestic sewage, upon which the sewer service charges shall be calculated, shall prima facie be the amount of water which is metered to the user of both water service and sanitary sewer service, except in cases where treatment facilities are furnished by others in which cases sanitary sewer service and sewer service charges therefor shall be rendered pursuant to contract. The following provisions shall
