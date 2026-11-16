@@ -1,0 +1,5 @@
+# B. Appeal.
+
+An appeal to the Council may be taken by the owner within ten (10) days of the date of the Mayor's order by filing with the Mayor and the City Clerk a notice of appeal, specifying the grounds thereof. The Mayor, upon receipt of notice, shall forthwith transmit to the Secretary of the Council, certified copies of all the papers constituting the record of the matter. Upon receipt of the record, the Secretary shall set the matter for public hearing and notify the Mayor and the owner of the date of the hearing. At the conclusion of the hearing, the Council may reverse, affirm or modify the order. The concurring vote of a majority of the Council shall be necessary to reverse the order. An appeal stays all proceedings in furtherance of the action appealed from, unless the Mayor certifies to the Council that by reason of facts stated in the certificate, a stay would in his opinion cause imminent peril to life or property. In such case, proceedings shall not be stayed other than by a restraining order granted by the Council on due and sufficient cause shown.
+
+---
