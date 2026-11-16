@@ -1,0 +1,3 @@
+# Section 305. Temporary privies - construction work.
+
+All employers of workmen engaged in construction operations shall provide on-site toilet facilities for the workmen, which facilities shall be weather tight and shall be maintained in a sanitary condition, completely fly proof and odorless, with a tight-fitting door on the toilet seat and a screened vent. Such facilities shall, in addition, consist of a water-flushed toilet, a temporary chemical toilet, or a sanitary pit-type privy approved by the Tulsa City-County Health Department as to the manner of construction and operation. If a pit-type privy is provided, the waste matter in the pit shall be covered with at least eighteen (18) inches of earth at the time the privy is moved.
