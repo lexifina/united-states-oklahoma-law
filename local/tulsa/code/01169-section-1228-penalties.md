@@ -1,0 +1,3 @@
+# Section 1228. Penalties.
+
+The Director of Finance shall have the authority to assess penalties against a ROW occupant for failure to comply with the terms of its occupancy permit or rights-of-way construction permit or any other portions of this chapter. Any such assessment must be provided to the ROW occupant in writing with a notice of violation and provide for a reasonable opportunity to cure the violation, provided that the violation is not a result of inclement weather. If the ROW occupant fails to remedy the deficiency by the end of the twenty (20) day period provided in Section 1227.C, the penalty amounts shall begin to accrue and shall continue to accrue until the date that the deficiency is corrected.
