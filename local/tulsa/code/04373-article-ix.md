@@ -1,0 +1,7 @@
+# ARTICLE IX.
+
+**Secretary of Trust.**
+
+The Trustees shall employ a Secretary of the Trustees to serve at their will, with compensation as set by themselves. The Secretary shall keep minutes of all meetings of the Trustees and shall maintain complete and accurate records of all their financial transactions, all such minutes, books and records to be on file in the office of the Trust. All meetings of the Trustees shall be open to the public, and the bonds, records and minutes of the Trustees shall be considered as public records and available for inspection at all times by any interest (sic) party.
+
+---
