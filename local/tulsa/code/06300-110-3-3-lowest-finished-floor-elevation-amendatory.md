@@ -1,0 +1,3 @@
+# 110.3.3 Lowest Finished Floor Elevation - Amendatory.
+
+When a lowest finished floor elevation is specified in a permit for structures located in flood hazard areas or areas prone to flooding, as established by the current City of Tulsa Regulatory Floodplain Map Atlas, no further vertical construction shall be performed after approval of the slab or floor, until an elevation certificate, verifying the lowest floor elevation, has been received and approved by the code official. The elevation certificate shall be prepared by a land surveyor or engineer who is licensed by the State of Oklahoma, using an appropriate form provided by the code official.
