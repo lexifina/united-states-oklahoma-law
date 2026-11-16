@@ -1,0 +1,9 @@
+# Section 411. Fees.
+
+**A.** From and after the date of acceptance of this Ordinance, as consideration of the granting of this franchise, for use of the Public Ways, and as a compensation for the rights and privileges enjoyed hereunder, Grantee agrees to pay to Grantor a sum of two percent (2%) of Gross Receipts.
+
+**B.** In addition to the sum provided for in Subsection 411.A above, Grantee shall also pay to Grantor an additional sum of one percent (1%) of Gross Receipts, to be deposited by Grantor into a special revenue fund for the maintenance and repair of Public Ways, including but not limited to right-of-way and median maintenance and enhancement; street and highway lighting maintenance, repair, and replacement; and Underground Installation cost reimbursement as provided for in Subsections 406.C and 408.H.
+
+**C.** The sums described above shall be payable monthly on or before the 20th day of each month, on receipts of Grantee for the preceding calendar month, and shall be in lieu of all concessions, charges, excise, franchise, licenses, occupation, privilege and permit fees, or taxes, except assessments for special improvements and ad valorem taxes.
+
+**D.** Should Grantee accept a franchise from any other city or town in which it agrees to pay a higher percentage of Gross Receipts than the percentage provided for in Subsection 411.A above, then and in that event Grantee shall immediately and without demand inform Grantor's governing body of such occurrence. Thereafter, at the sole discretion of Grantor's governing body and pursuant to such process as it deems appropriate, Grantee may be directed by Grantor's governing body to increase the percentage of Gross Receipts to be paid to Grantor hereunder to such higher percentage to the extent such increase is allowed by the Charter of the City of Tulsa and other applicable law.
