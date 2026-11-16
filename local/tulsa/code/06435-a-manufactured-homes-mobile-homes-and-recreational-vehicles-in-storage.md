@@ -1,0 +1,3 @@
+# A. Manufactured homes, mobile homes and recreational vehicles in storage.
+
+Manufactured homes, mobile homes and recreational vehicles not intended for occupancy may be parked only in a separately designated storage area within the manufactured home subdivision, mobile home park or recreational vehicle park or in another storage area authorized under the zoning code of the City of Tulsa, Title 42, Tulsa Revised Ordinances. When the mobile home or recreational vehicle is parked in a designated storage area, no fees or permits are required. When the mobile home is stored on a mobile home lot, it shall comply with the applicable bulk and area requirements in the zoning code of the City of Tulsa, Section 403, Chapter 4, Title 42,
