@@ -1,0 +1,5 @@
+# Section 1401. Membership.
+
+The Commission shall be composed of nineteen (19) members appointed by the Mayor and confirmed by the Council. The members shall be thirteen members representing a diverse array of Route 66 street alignments, Council districts, and industries, and the following individuals or their designees: the Tulsa City Councilors for Districts 1, 2, 3, 4, 5 and 6. However, no more than four (4) individuals holding the office of City Councilor shall personally hold the Commission seat at any time.
+
+Beginning July 1, 2024, one-third (⅓) of the members shall be appointed for terms of one (1) year; one-third (⅓) for terms of two (2) years; and one-third (⅓) for terms of three (3) years. Thereafter, members shall be appointed for three (3) year terms; provided, however, that all members shall hold office until their successors are appointed and qualified. Members of the Commission shall serve without compensation and no member shall receive any compensation from the City or from any trust, donation or legacy for any service relating to membership on the Commission.
