@@ -1,0 +1,15 @@
+# Section 105. Vendor's duty to collect and remit tax.
+
+**A.** The tax levied hereunder shall be paid by the consumer or user to the vendor, and it shall be the duty of each and every vendor in this City to collect from the consumer or user the full amount of the tax levied by this chapter or an amount equal as nearly as possible or practicable to the average equivalent thereof. Every person required to collect any tax imposed by this chapter, and in the case of a corporation, each principal officer thereof, shall be personally liable for such tax.
+
+**B.** Vendors shall add the tax imposed hereunder, or the average equivalent thereof, to the sales price or charge and, when added, such tax shall constitute a part of such price or charge, shall be a debt from the consumer or user to vendor until paid and shall be recoverable at law in the same manner as other debts.
+
+**C.** A vendor, as defined herein, who willfully or intentionally fails, neglects or refuses to collect the full amount of the tax levied by this chapter, or willfully or intentionally fails, neglects or refuses to comply with the provisions of this chapter, or remits or rebates to a consumer or user, either directly or indirectly, and by whatsoever means, all or any part of the tax herein levied, or makes in any form of advertising, verbally or otherwise, any statement which infers that he is absorbing the tax or paying the tax for the consumer or user by an adjustment of prices or at a price including the tax, or in any manner whatsoever, shall be deemed guilty of an offense and, upon conviction thereof, shall be punished by a fine of not more than Five Hundred Dollars ($500.00), excluding costs, fees, and assessments, and/or by imprisonment in the City jail for a period of not more than sixty (60) days. Each day a violation exists shall constitute a separate violation.
+
+**D.** Any sum or sums collected or required to be collected in accordance with the provisions of this title shall be deemed to be held in trust for the City of Tulsa, Oklahoma. Any person, firm, corporation, joint venture or association that willfully or intentionally fails, neglects or refuses to remit the tax, after the tax levied by this chapter was collected, shall be guilty of a misdemeanor offense and, upon conviction thereof, shall be punished by a fine of not more than Five Hundred Dollars ($500.00), excluding costs, fees, and assessments, and/or by imprisonment in the City jail for a period of not more than sixty (60) days. Each day a violation exists shall constitute a separate violation.
+
+**E.** It shall be unlawful for any of the following vendors to engage in or transact a business of reselling tangible personal property or services within the City of Tulsa, unless a written sales tax permit has been issued to him. This subsection shall apply to:
+
+1. Any vendor who is regularly and continuously engaged in a business at an established place of business and makes sales subject to the Oklahoma sales tax code;
+
+2. Any vendor who is engaged in a business in the City of Tulsa and makes sales incidental to such business which are subject to the Oklahoma sales tax code;
