@@ -1,0 +1,3 @@
+# B. Nonconforming lots in residential zoning districts.
+
+In residential zoning districts, a single detached house may be erected on a nonconforming lot without complying with the minimum lot area, minimum lot area per unit, minimum lot width, minimum street frontage or minimum open space per unit requirements of the subject zoning district, provided that at least fifty (50) percent of the lot area remains as open space. All other lot and building regulations apply, except that detached houses may be erected on corner lots that are nonconforming with regard to lot width, subject to a reduced minimum street side building setback of five (5) feet. Garages that are accessed through a side yard abutting a street must be set back at least twenty (20) feet.
