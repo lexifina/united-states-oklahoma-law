@@ -1,0 +1,3 @@
+# Section 110. Probationary fee.
+
+A court granting probation shall fix a monthly probation fee as set forth in Section 108 ("Schedule of Costs, Penalties and Assessments") of this chapter to be paid by the probationer to the Municipal Court Clerk to be collected as court costs during the probationary period; provided, however, that this mandatory fee will not pertain if, in the judgment of the Court, such a fee would impose an unnecessary hardship on the probationer. In such hardship cases, the Court shall expressly waive the fee. The Court shall make payment of the fee a condition of granting or continuing the probation. Such condition shall be imposed whether the probation is incident to the suspending of execution
