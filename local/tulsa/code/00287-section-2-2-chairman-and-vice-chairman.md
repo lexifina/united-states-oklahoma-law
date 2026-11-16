@@ -1,0 +1,3 @@
+# Section 2.2. Chairman and vice chairman.
+
+The Civil Service Commission shall elect a Chairman and Vice Chairman and shall hold a minimum of one (1) regular meeting each month. The Chairman or any two (2) Commission members may call special meetings of the Civil Service Commission. Members shall serve without compensation. The Civil Service Commission may summon and compel the attendance and testimony of witnesses, the production of books, papers, or other evidence, and may impose penalties established by rule for refusal to obey an order or a subpoena. All meetings shall be open to the public as provided by the laws of Oklahoma.
