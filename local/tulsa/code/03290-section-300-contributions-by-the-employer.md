@@ -1,0 +1,5 @@
+# Section 300. Contributions by the Employer.
+
+3. If the annual actuarial study shall at any time result in a finding that the Funded Ratio is less than one hundred and twenty percent (120%), the Employer shall resume making the minimum Employer contribution required by this paragraph no later than the next Plan Year after such finding.
+
+4. Subject to the provisions of Section 302 hereof, all contributions made by the Employer to the Fund shall be irrevocable and shall be used solely for the exclusive benefit of Participants and their beneficiaries and to defray reasonable expenses of the Plan or Fund. Forfeitures arising because of death or Termination of Employment before a Participant becomes eligible for a benefit from the Plan or arising for any other reason shall be applied to reduce the cost of the Plan, not to increase the benefits otherwise payable to Participants. Employer contributions shall be deposited in the Fund no later than five (5) calendar days following each pay day, in such amounts as are described herein.
