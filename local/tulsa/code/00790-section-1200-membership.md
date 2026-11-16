@@ -1,0 +1,3 @@
+# Section 1200. Membership.
+
+terms of one (1) year; three (3) member appointments, including one (1) appointment arising from County Commission recommendation, shall serve terms of two (2) years and five (5) member appointments, including two (2) appointments arising from County Commission recommendation, shall serve terms of three (3) years. Thereafter, all appointments shall be for terms of three (3) years, all terms expiring on the anniversary date of their initial appointments; provided, however, that all such appointees, except those appointees who create a vacancy pursuant to this Section, shall hold their offices until their successors have been appointed and confirmed.
