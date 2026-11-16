@@ -1,0 +1,3 @@
+# Section 113. Misrepresentation of pricing.
+
+No person shall misrepresent the price of any commodity or service sold, offered, exposed or advertised for sale by weight, measure or count, nor represent the price in any manner calculated or tending to mislead or in any way to deceive a person.
