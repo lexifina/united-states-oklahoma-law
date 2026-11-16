@@ -1,0 +1,7 @@
+# Section 25. Superior law—Provisions to be severable.
+
+The provisions of this amended Charter and of any ordinance shall be construed not to conflict with any provisions of the Constitution of the United States of America or of the Constitution of Oklahoma or of the laws of Oklahoma which are applicable to cities which have adopted a charter in accord with Article XVIII, Section 3, of the Constitution of Oklahoma.
+
+If any article, section, or part of this amended Charter shall be held unconstitutional or invalid for any reason by the Attorney General of Oklahoma in the review of this amended Charter as required by Article XVIII, Section 3, of the Constitution of Oklahoma or by a court of competent jurisdiction, such holding shall not be construed to invalidate or impair the remainder of this amended Charter which shall continue in full force and effect. If any article, section, or part of this amended Charter shall be unconstitutional or invalid in its application to a particular person or matter, such article, section, or part shall continue in full force and effect as to all other persons or matters to which it may be constitutionally or legally applied. Should any constitutional provision or law which may operate to bar the effectiveness of any provision of this amended Charter cease to operate by repeal, amendment, or otherwise, such Charter provision shall become fully effective and operative without re-enactment or subsequent adoption.
+
+---
