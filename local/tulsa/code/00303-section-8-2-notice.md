@@ -1,0 +1,3 @@
+# Section 8.2. Notice.
+
+Persons in the classified service who are suspended without pay, removed, or demoted shall be notified in writing of the specific cause thereof within five (5) days following such action. A copy of such statement of cause shall be filed with the Personnel Director. Within ten (10) days from the receipt of such notice, the person affected may file a written request with the Personnel Director for a hearing before the Civil Service Commission. The Civil Service Commission shall hold a public hearing within thirty (30) days after the filing of the request. If such person shall fail to request a hearing before the Civil Service Commission as provided herein, the suspension without pay, removal, or demotion shall be final.
