@@ -1,0 +1,3 @@
+# A. General provision.
+
+The City Council of the City of Tulsa shall file copies of its meeting agendas and minutes of meetings, posted or kept in compliance with the Oklahoma "Open Meeting Act," with the Tulsa City-County Library. All boards, commissions, trusts and authorities of the City of Tulsa, whether created by the City Charter, by ordinance, by trust indenture or by other legal instrument, shall file with the Tulsa City-County Library copies of all meeting agendas and minutes of meetings of the respective board, commission, trust or authority, which are posted and kept in compliance with the Oklahoma "Open Meeting Act."
