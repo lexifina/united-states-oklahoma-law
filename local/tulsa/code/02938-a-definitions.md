@@ -1,0 +1,5 @@
+# A. Definitions.
+
+**Bar** shall be defined as any location or premises which has as its main purpose the sale or distribution of alcoholic beverages for on-premises consumption, notwithstanding that as an incidental service, meals or short-order foods are made available therein. Determination of the 'main purpose' of a location or premises is that determined by the Oklahoma Alcoholic Beverage Laws Enforcement Commission pursuant to Title 37A, Section 6-114, of the Oklahoma Statutes. For purposes of this Section, the term 'Bar' shall also include taverns, brew pubs, breweries, microbreweries, distilleries, wineries, tasting rooms and other places of public accommodation offering alcoholic beverages for on-premises consumption, and shall also include hookah bars, cigar bars, and vaping lounges offering their products for on-premises consumption, whether or not such businesses offer food or beverages for sale.
+
+**Restaurant** shall be defined as any location or premises which has as its main purpose the sale of food to customers for on-premises consumption and shall include and encompass food courts, cafes, and coffeehouses.
