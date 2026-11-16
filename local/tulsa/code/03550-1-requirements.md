@@ -1,0 +1,3 @@
+# 1. Requirements:
+
+a. The engineer shall, in conformity with City of Tulsa design criteria, prepare project plans, specifications and other engineering documents as may be necessary for the proper construction of the project(s), including but not limited to, preparation and documentation of record drawings, and shall perform construction oversight of the project improvements as they are constructed by the owner and the owner's construction contractor(s) until final acceptance by the City. The City of Tulsa Standard Specifications for Engineering Services shall be attached, incorporated by reference, and made a part of this contract.
