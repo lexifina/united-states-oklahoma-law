@@ -1,0 +1,3 @@
+# Section 1703. Parklet permit required.
+
+No person shall construct, install, operate or maintain a parklet without first obtaining a permit from the City of Tulsa, through the Tulsa Planning Office at the Indian Nations Council of Governments (INCOG) or through the self-certification process for temporary parklets set forth herein. The Tulsa Planning Office shall receive, review, consult with applicable departments of the City of Tulsa and either approve or deny all parklet permit applications. The Tulsa Planning Office shall develop and distribute to parklet permit applicants, a Parklet Permit Manual which shall set forth the terms and conditions which must be satisfied by applicants before a permit may be issued.
