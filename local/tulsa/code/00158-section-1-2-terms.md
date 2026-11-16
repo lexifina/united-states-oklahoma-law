@@ -1,0 +1,3 @@
+# Section 1.2. Terms.
+
+The term of office of the Mayor elected in the year 1990 shall commence on the first Tuesday after the first Monday in May in the year 1990 and shall expire on the first Monday in April in the year 1994; thereafter, the Mayor shall serve for a term of four (4) years. The terms of office of the Councilors and the City Auditor elected in the year 1990 shall commence on the first Tuesday after the first Monday in May in the year 1990 and shall expire on the first Monday in April in the year 1992; thereafter, the City Auditor and the Councilors shall serve for terms of two (2) years. All terms of office shall commence and expire at 2:00 o'clock p.m.
