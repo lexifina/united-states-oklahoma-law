@@ -1,0 +1,17 @@
+{
+  "corpus": "us/oklahoma/acts",
+  "path": "united-states/oklahoma/acts",
+  "name": "Oklahoma law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Oklahoma law",
+  "language": "en",
+  "code": "US-OK",
+  "coverage": "33,602 dated versions of 66,921 files from 1927-02-08 to 2026-12-01: constitution 405 files; code 33,019 files; session laws 22,808 files, 1949-2026; administrative code 509 files; register 2,663 files, 2003-2015; court rules 84 files; city codes (2 cities) 7,433 files",
+  "history": "current-only",
+  "history_from": "1927-02-08",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Oklahoma State Senate (Legislative Service Bureau)",
+  "future_branch": "future",
+  "record_note": "Publisher: Oklahoma State Senate (Legislative Service Bureau). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 6,389 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
